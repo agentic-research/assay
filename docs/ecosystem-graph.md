@@ -1,8 +1,8 @@
 # assay map
 
 - Resolved edges: 145
-- External dependencies: 4584
-- Dangling producers: 10703
+- External dependencies: 4600
+- Dangling producers: 10707
 
 ## Graph
 
@@ -603,11 +603,11 @@ graph LR
 - `go` (cli_binary) — .github/workflows/ci.yml:29
 - `go` (cli_binary) — .github/workflows/ci.yml:31
 - `go` (cli_binary) — .github/workflows/ci.yml:64
-- `go` (cli_binary) — .github/workflows/ci.yml:82
+- `go` (cli_binary) — .github/workflows/ci.yml:79
 - `go` (cli_binary) — .github/workflows/cloister-schema-go.yml:64
 - `go` (cli_binary) — .github/workflows/docs.yml:50
 - `go` (cli_binary) — .github/workflows/find-smells.yml:66
-- `go` (cli_binary) — .github/workflows/integration.yml:66
+- `go` (cli_binary) — .github/workflows/integration.yml:65
 - `go` (cli_binary) — .github/workflows/leyline-schema-go.yml:79
 - `go` (cli_binary) — .github/workflows/openssl.yml:30
 - `go` (cli_binary) — .github/workflows/release.yml:96
@@ -641,7 +641,7 @@ graph LR
 - `printf` (cli_binary) — .github/workflows/coverage.yml:85
 - `printf` (cli_binary) — .github/workflows/release-dryrun.yml:183
 - `providers:` (cli_binary) — .github/workflows/oidc-signing.yml:66
-- `python3` (cli_binary) — .github/workflows/ci.yml:124
+- `python3` (cli_binary) — .github/workflows/ci.yml:161
 - `regen.sh` (cli_binary) — .github/workflows/cloister-schema-go.yml:69
 - `regen.sh` (cli_binary) — .github/workflows/leyline-schema-go.yml:84
 - `rsry` (cli_binary) — .github/workflows/bead-diff.yml:74
@@ -663,7 +663,7 @@ graph LR
 - `task` (cli_binary) — .github/workflows/ci.yml:40
 - `task` (cli_binary) — .github/workflows/ci.yml:54
 - `task` (cli_binary) — .github/workflows/ci.yml:69
-- `task` (cli_binary) — .github/workflows/ci.yml:85
+- `task` (cli_binary) — .github/workflows/ci.yml:82
 - `task` (cli_binary) — .github/workflows/ci.yml:130
 - `task` (cli_binary) — .github/workflows/ci.yml:151
 - `task` (cli_binary) — .github/workflows/coverage.yml:48
@@ -672,7 +672,7 @@ graph LR
 - `task` (cli_binary) — .github/workflows/find-smells.yml:72
 - `task` (cli_binary) — .github/workflows/find-smells.yml:80
 - `task` (cli_binary) — .github/workflows/generated-drift.yml:99
-- `task` (cli_binary) — .github/workflows/integration.yml:71
+- `task` (cli_binary) — .github/workflows/integration.yml:70
 - `task` (cli_binary) — .github/workflows/leyline-schema-go.yml:74
 - `task` (cli_binary) — .github/workflows/mutants.yml:71
 - `task` (cli_binary) — .github/workflows/mutants.yml:179
@@ -1172,6 +1172,7 @@ graph LR
 - `database/sql` (go_module) — graph/parse_blobs.go:4
 - `database/sql` (go_module) — graph/projection_version.go:4
 - `database/sql` (go_module) — graph/props_compat.go:4
+- `database/sql` (go_module) — graph/records_load.go:4
 - `database/sql` (go_module) — graph/ref_search.go:4
 - `database/sql` (go_module) — graph/refs_resolve.go:4
 - `database/sql` (go_module) — graph/scan_pool.go:5
@@ -1351,6 +1352,7 @@ graph LR
 - `encoding/json` (go_module) — graph/memstore_callees.go:4
 - `encoding/json` (go_module) — graph/nodes_table_reader.go:5
 - `encoding/json` (go_module) — graph/props.go:3
+- `encoding/json` (go_module) — graph/records_load.go:5
 - `encoding/json` (go_module) — graph/sqlite.go:5
 - `encoding/json` (go_module) — graph/sqlite_graph.go:5
 - `encoding/json` (go_module) — graph/sqlite_graph_scan_record.go:5
@@ -1481,6 +1483,7 @@ graph LR
 - `errors` (go_module) — graph/memstore.go:5
 - `errors` (go_module) — graph/projection_version.go:5
 - `errors` (go_module) — graph/props_compat.go:5
+- `errors` (go_module) — graph/records_load.go:6
 - `errors` (go_module) — graph/scan_pool.go:6
 - `errors` (go_module) — internal/buildcache/cache_ast.go:45
 - `errors` (go_module) — internal/buildcache/cache_oci.go:44
@@ -1507,6 +1510,7 @@ graph LR
 - `errors` (go_module) — internal/mcpharness/conn.go:17
 - `errors` (go_module) — internal/mcpharness/plan.go:5
 - `errors` (go_module) — internal/mcpserve/serve.go:5
+- `errors` (go_module) — internal/mcpserve/serve_direct.go:4
 - `errors` (go_module) — internal/mcpserve/serve_handler_get_overview.go:6
 - `errors` (go_module) — internal/mcpserve/serve_lsp.go:6
 - `errors` (go_module) — internal/mcpserve/serve_registry.go:9
@@ -1659,6 +1663,7 @@ graph LR
 - `fmt` (go_module) — graph/projection_version.go:6
 - `fmt` (go_module) — graph/props_compat.go:6
 - `fmt` (go_module) — graph/quotient.go:4
+- `fmt` (go_module) — graph/records_load.go:7
 - `fmt` (go_module) — graph/ref_search.go:5
 - `fmt` (go_module) — graph/refs_resolve.go:5
 - `fmt` (go_module) — graph/sqlite_graph.go:6
@@ -2063,6 +2068,7 @@ graph LR
 - `github.com/agentic-research/mache/api` (go_module) — internal/mache/engine.go:14
 - `github.com/agentic-research/mache/api` (go_module) — internal/materialize/project.go:10
 - `github.com/agentic-research/mache/api` (go_module) — internal/mcpserve/serve.go:16
+- `github.com/agentic-research/mache/api` (go_module) — internal/mcpserve/serve_direct.go:10
 - `github.com/agentic-research/mache/api` (go_module) — internal/mcpserve/serve_mount.go:9
 - `github.com/agentic-research/mache/api` (go_module) — internal/mcpserve/serve_positional.go:8
 - `github.com/agentic-research/mache/api` (go_module) — internal/mcpserve/serve_registry.go:19
@@ -2118,6 +2124,7 @@ graph LR
 - `github.com/agentic-research/mache/graph` (go_module) — internal/mcpserve/serve_architecture.go:13
 - `github.com/agentic-research/mache/graph` (go_module) — internal/mcpserve/serve_dataflow.go:11
 - `github.com/agentic-research/mache/graph` (go_module) — internal/mcpserve/serve_diagram.go:8
+- `github.com/agentic-research/mache/graph` (go_module) — internal/mcpserve/serve_direct.go:11
 - `github.com/agentic-research/mache/graph` (go_module) — internal/mcpserve/serve_handler_find_callees.go:9
 - `github.com/agentic-research/mache/graph` (go_module) — internal/mcpserve/serve_handler_find_callers.go:8
 - `github.com/agentic-research/mache/graph` (go_module) — internal/mcpserve/serve_handler_find_definition.go:9
@@ -2219,6 +2226,7 @@ graph LR
 - `github.com/agentic-research/mache/internal/ingest` (go_module) — internal/lltest/project.go:10
 - `github.com/agentic-research/mache/internal/ingest` (go_module) — internal/materialize/project.go:11
 - `github.com/agentic-research/mache/internal/ingest` (go_module) — internal/mcpserve/serve.go:20
+- `github.com/agentic-research/mache/internal/ingest` (go_module) — internal/mcpserve/serve_direct.go:12
 - `github.com/agentic-research/mache/internal/ingest` (go_module) — internal/projtest/projtest.go:20
 - `github.com/agentic-research/mache/internal/ingest` (go_module) — internal/schemainfer/infer.go:11
 - `github.com/agentic-research/mache/internal/ingest` (go_module) — internal/testfixtures/registry.go:30
@@ -2392,6 +2400,7 @@ graph LR
 - `github.com/agentic-research/mache/internal/template` (go_module) — graph/sqlite_graph_scan.go:14
 - `github.com/agentic-research/mache/internal/template` (go_module) — internal/ingest/engine.go:14
 - `github.com/agentic-research/mache/internal/template` (go_module) — internal/mcpserve/serve.go:26
+- `github.com/agentic-research/mache/internal/template` (go_module) — internal/mcpserve/serve_direct.go:13
 - `github.com/agentic-research/mache/internal/template` (go_module) — internal/projtest/projtest.go:23
 - `github.com/agentic-research/mache/internal/template` (go_module) — internal/smells/smell_sarif.go:9
 - `github.com/agentic-research/mache/internal/template` (go_module) — internal/testfixtures/registry.go:32
@@ -3093,6 +3102,7 @@ graph LR
 - `io` (go_module) — gen/go/verify/middleware.go:8
 - `io` (go_module) — graph/arena.go:6
 - `io` (go_module) — graph/hotswap.go:4
+- `io` (go_module) — graph/records_load.go:8
 - `io` (go_module) — graph/store.go:13
 - `io` (go_module) — graph/store_local.go:9
 - `io` (go_module) — internal/audio/audio.go:8
@@ -3235,6 +3245,7 @@ graph LR
 - `log` (go_module) — internal/leylinegraph/reap.go:4
 - `log` (go_module) — internal/materialize/project.go:5
 - `log` (go_module) — internal/mcpserve/serve.go:7
+- `log` (go_module) — internal/mcpserve/serve_direct.go:5
 - `log` (go_module) — internal/mcpserve/serve_handler_get_overview.go:8
 - `log` (go_module) — internal/mcpserve/serve_hosted.go:6
 - `log` (go_module) — internal/mcpserve/serve_lsp.go:9
@@ -3517,6 +3528,7 @@ graph LR
 - `os` (go_module) — graph/memstore_refsdb.go:7
 - `os` (go_module) — graph/memstore_write.go:4
 - `os` (go_module) — graph/nodes_table_reader.go:8
+- `os` (go_module) — graph/records_load.go:9
 - `os` (go_module) — graph/sqlite_graph.go:8
 - `os` (go_module) — graph/sqlite_graph_callees.go:6
 - `os` (go_module) — graph/store_local.go:10
@@ -3587,6 +3599,7 @@ graph LR
 - `os` (go_module) — internal/materialize/project.go:6
 - `os` (go_module) — internal/mcpharness/testing.go:7
 - `os` (go_module) — internal/mcpserve/serve.go:9
+- `os` (go_module) — internal/mcpserve/serve_direct.go:6
 - `os` (go_module) — internal/mcpserve/serve_hosted.go:9
 - `os` (go_module) — internal/mcpserve/serve_mount.go:6
 - `os` (go_module) — internal/mcpserve/serve_positional.go:5
@@ -3796,6 +3809,7 @@ graph LR
 - `path/filepath` (go_module) — internal/mcpserve/serve.go:11
 - `path/filepath` (go_module) — internal/mcpserve/serve_architecture.go:7
 - `path/filepath` (go_module) — internal/mcpserve/serve_dataflow.go:7
+- `path/filepath` (go_module) — internal/mcpserve/serve_direct.go:7
 - `path/filepath` (go_module) — internal/mcpserve/serve_handler_find_callees.go:7
 - `path/filepath` (go_module) — internal/mcpserve/serve_handler_get_overview.go:10
 - `path/filepath` (go_module) — internal/mcpserve/serve_handler_list_directory.go:7
@@ -3994,6 +4008,7 @@ graph LR
 - `strconv` (go_module) — cmd/webarena/main.go:16
 - `strconv` (go_module) — gen/go/identity.capnp.go:9
 - `strconv` (go_module) — graph/nodes_shape.go:4
+- `strconv` (go_module) — graph/records_load.go:10
 - `strconv` (go_module) — graph/sqlite_graph_refs.go:8
 - `strconv` (go_module) — internal/api/schemacache.go:31
 - `strconv` (go_module) — internal/api/voice.go:9
@@ -4533,6 +4548,7 @@ graph LR
 - `time` (go_module) — internal/materialize/project.go:8
 - `time` (go_module) — internal/mcpharness/testing.go:10
 - `time` (go_module) — internal/mcpserve/serve.go:14
+- `time` (go_module) — internal/mcpserve/serve_direct.go:8
 - `time` (go_module) — internal/mcpserve/serve_hosted.go:14
 - `time` (go_module) — internal/mcpserve/serve_lsp.go:13
 - `time` (go_module) — internal/mcpserve/serve_registry.go:17
@@ -8889,6 +8905,7 @@ graph LR
 - `github.com/agentic-research/mache/graph.ErrGraphNotCached.Error` (go_package_symbol) — graph/store.go
 - `github.com/agentic-research/mache/graph.ErrNodeCountUnavailable` (go_package_symbol) — graph/capabilities.go
 - `github.com/agentic-research/mache/graph.ErrNotFound` (go_package_symbol) — graph/graph.go
+- `github.com/agentic-research/mache/graph.ErrNotRecordArray` (go_package_symbol) — graph/records_load.go
 - `github.com/agentic-research/mache/graph.ErrStalePropsSchema` (go_package_symbol) — graph/props_compat.go
 - `github.com/agentic-research/mache/graph.ErrUnknownProjection` (go_package_symbol) — graph/projection_version.go
 - `github.com/agentic-research/mache/graph.ExportSQLite` (go_package_symbol) — graph/sqlite.go
@@ -8934,6 +8951,7 @@ graph LR
 - `github.com/agentic-research/mache/graph.IsCallersPath` (go_package_symbol) — graph/vdirpath.go
 - `github.com/agentic-research/mache/graph.IsDiagPath` (go_package_symbol) — graph/vdirpath.go
 - `github.com/agentic-research/mache/graph.IsFileLevelSentinel` (go_package_symbol) — graph/sentinel.go
+- `github.com/agentic-research/mache/graph.LoadRecords` (go_package_symbol) — graph/records_load.go
 - `github.com/agentic-research/mache/graph.LocalStore` (go_package_symbol) — graph/store.go
 - `github.com/agentic-research/mache/graph.LocalStore.Delete` (go_package_symbol) — graph/store_local.go
 - `github.com/agentic-research/mache/graph.LocalStore.Get` (go_package_symbol) — graph/store_local.go
@@ -9372,6 +9390,7 @@ graph LR
 - `github.com/agentic-research/mache/graph.raw` (go_package_symbol) — graph/sqlite_resolver.go
 - `github.com/agentic-research/mache/graph.readerStmts` (go_package_symbol) — graph/nodes_table_reader.go
 - `github.com/agentic-research/mache/graph.readerStmts.all` (go_package_symbol) — graph/nodes_table_reader.go
+- `github.com/agentic-research/mache/graph.rec` (go_package_symbol) — graph/records_load.go
 - `github.com/agentic-research/mache/graph.rec` (go_package_symbol) — graph/sqlite.go
 - `github.com/agentic-research/mache/graph.record` (go_package_symbol) — graph/nodes_table_reader.go
 - `github.com/agentic-research/mache/graph.record` (go_package_symbol) — graph/sqlite.go
@@ -11319,6 +11338,7 @@ graph LR
 - `github.com/agentic-research/mache/internal/mcpserve.serveOverHTTP` (go_package_symbol) — internal/mcpserve/serve.go
 - `github.com/agentic-research/mache/internal/mcpserve.serveOverStdio` (go_package_symbol) — internal/mcpserve/serve.go
 - `github.com/agentic-research/mache/internal/mcpserve.servePath` (go_package_symbol) — internal/mcpserve/serve.go
+- `github.com/agentic-research/mache/internal/mcpserve.serveRecordsDirect` (go_package_symbol) — internal/mcpserve/serve_direct.go
 - `github.com/agentic-research/mache/internal/mcpserve.serveRepo` (go_package_symbol) — internal/mcpserve/serve.go
 - `github.com/agentic-research/mache/internal/mcpserve.serveSchema` (go_package_symbol) — internal/mcpserve/serve.go
 - `github.com/agentic-research/mache/internal/mcpserve.serveStdio` (go_package_symbol) — internal/mcpserve/serve.go
