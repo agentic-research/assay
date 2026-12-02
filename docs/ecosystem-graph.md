@@ -1,8 +1,8 @@
 # assay map
 
-- Resolved edges: 145
-- External dependencies: 4600
-- Dangling producers: 10707
+- Resolved edges: 146
+- External dependencies: 4599
+- Dangling producers: 10713
 
 ## Graph
 
@@ -17,7 +17,7 @@ graph LR
   r6e21c8a2bfc1["rosary"]
   rd1b22914fe0d["signet"]
   r9552a99b60ad["x-ray"]
-  rf37e470d3d1f -->|"7 artifacts"| reb5a932da9cd
+  rf37e470d3d1f -->|"8 artifacts"| reb5a932da9cd
   r25b25442ba7e -->|"3 artifacts"| reb5a932da9cd
   r6e21c8a2bfc1 -->|"5 artifacts"| reb5a932da9cd
   rd1b22914fe0d -->|"1 artifact"| r08abb6cc63fa
@@ -406,7 +406,7 @@ graph LR
 - `tar` (cargo_crate) — /home/runner/work/_temp/ecosystem/ley-line-open/rs/third_party/libkrun/src/aws_nitro/Cargo.toml:15
 - `tdx` (cargo_crate) — /home/runner/work/_temp/ecosystem/ley-line-open/rs/third_party/libkrun/src/arch/Cargo.toml:28
 - `tdx` (cargo_crate) — /home/runner/work/_temp/ecosystem/ley-line-open/rs/third_party/libkrun/src/vmm/Cargo.toml:56
-- `tempfile` (cargo_crate) — /home/runner/work/_temp/ecosystem/cloister/rs/crates/host-runtime/Cargo.toml:68
+- `tempfile` (cargo_crate) — /home/runner/work/_temp/ecosystem/cloister/rs/crates/host-runtime/Cargo.toml:73
 - `tempfile` (cargo_crate) — /home/runner/work/_temp/ecosystem/ley-line-open/rs/Cargo.toml:62
 - `tempfile` (cargo_crate) — /home/runner/work/_temp/ecosystem/ley-line-open/rs/ll-core/core/Cargo.toml:34
 - `tempfile` (cargo_crate) — /home/runner/work/_temp/ecosystem/ley-line-open/rs/ll-core/schema-spec/Cargo.toml:41
@@ -1958,7 +1958,7 @@ graph LR
 - `github.com/RoaringBitmap/roaring` (go_module) — graph/memstore.go:11
 - `github.com/RoaringBitmap/roaring` (go_module) — graph/memstore_refsdb.go:10
 - `github.com/RoaringBitmap/roaring` (go_module) — graph/memstore_write.go:9
-- `github.com/RoaringBitmap/roaring` (go_module) — graph/sqlite_graph.go:14
+- `github.com/RoaringBitmap/roaring` (go_module) — graph/sqlite_graph.go:13
 - `github.com/RoaringBitmap/roaring` (go_module) — graph/sqlite_graph_refs.go:11
 - `github.com/RoaringBitmap/roaring` (go_module) — internal/lattice/closure.go:3
 - `github.com/RoaringBitmap/roaring` (go_module) — internal/lattice/context.go:7
@@ -2052,7 +2052,7 @@ graph LR
 - `github.com/agentic-research/mache/api` (go_module) — cmd/pack.go:13
 - `github.com/agentic-research/mache/api` (go_module) — graph/direct_schema.go:8
 - `github.com/agentic-research/mache/api` (go_module) — graph/open.go:4
-- `github.com/agentic-research/mache/api` (go_module) — graph/sqlite_graph.go:15
+- `github.com/agentic-research/mache/api` (go_module) — graph/sqlite_graph.go:14
 - `github.com/agentic-research/mache/api` (go_module) — graph/sqlite_graph_scan_record.go:10
 - `github.com/agentic-research/mache/api` (go_module) — graph/sqlite_graph_schema.go:6
 - `github.com/agentic-research/mache/api` (go_module) — graph/writable_graph.go:9
@@ -2371,7 +2371,7 @@ graph LR
 - `github.com/agentic-research/mache/internal/projcfg` (go_module) — internal/smells/smell_rules_config.go:9
 - `github.com/agentic-research/mache/internal/projcfg` (go_module) — tools/bench-cold/main.go:42
 - `github.com/agentic-research/mache/internal/refsvtab` (go_module) — graph/memstore_refsdb.go:11
-- `github.com/agentic-research/mache/internal/refsvtab` (go_module) — graph/sqlite_graph.go:16
+- `github.com/agentic-research/mache/internal/refsvtab` (go_module) — graph/sqlite_graph.go:15
 - `github.com/agentic-research/mache/internal/schemainfer` (go_module) — cmd/mount.go:27
 - `github.com/agentic-research/mache/internal/schemainfer` (go_module) — internal/mcpserve/serve_hosted.go:17
 - `github.com/agentic-research/mache/internal/schemainfer` (go_module) — internal/mcpserve/serve_mount.go:13
@@ -3342,7 +3342,7 @@ graph LR
 - `modernc.org/sqlite` (go_module) — ext/boltdb/boltdb.go:12
 - `modernc.org/sqlite` (go_module) — graph/memstore_refsdb.go:12
 - `modernc.org/sqlite` (go_module) — graph/sqlite.go:10
-- `modernc.org/sqlite` (go_module) — graph/sqlite_graph.go:17
+- `modernc.org/sqlite` (go_module) — graph/sqlite_graph.go:16
 - `modernc.org/sqlite` (go_module) — graph/sqlite_resolver.go:9
 - `modernc.org/sqlite` (go_module) — graph/writable_graph.go:10
 - `modernc.org/sqlite` (go_module) — internal/buildcache/cache.go:38
@@ -3758,7 +3758,6 @@ graph LR
 - `path/filepath` (go_module) — graph/memstore_callees.go:6
 - `path/filepath` (go_module) — graph/memstore_delete.go:3
 - `path/filepath` (go_module) — graph/memstore_write.go:5
-- `path/filepath` (go_module) — graph/sqlite_graph.go:9
 - `path/filepath` (go_module) — graph/sqlite_graph_callees.go:7
 - `path/filepath` (go_module) — graph/store_local.go:11
 - `path/filepath` (go_module) — graph/vdirpath.go:4
@@ -4099,7 +4098,7 @@ graph LR
 - `strings` (go_module) — graph/ref_tokens.go:3
 - `strings` (go_module) — graph/refs_resolve.go:7
 - `strings` (go_module) — graph/sentinel.go:3
-- `strings` (go_module) — graph/sqlite_graph.go:10
+- `strings` (go_module) — graph/sqlite_graph.go:9
 - `strings` (go_module) — graph/sqlite_graph_callees.go:8
 - `strings` (go_module) — graph/sqlite_graph_content_hash.go:6
 - `strings` (go_module) — graph/sqlite_graph_refs.go:9
@@ -4306,7 +4305,7 @@ graph LR
 - `sync` (go_module) — graph/parse_blobs.go:6
 - `sync` (go_module) — graph/scan_pool.go:7
 - `sync` (go_module) — graph/sheaf_invalidate.go:5
-- `sync` (go_module) — graph/sqlite_graph.go:11
+- `sync` (go_module) — graph/sqlite_graph.go:10
 - `sync` (go_module) — graph/sqlite_graph_scan.go:10
 - `sync` (go_module) — graph/sqlite_resolver.go:7
 - `sync` (go_module) — graph/writable_graph.go:6
@@ -4507,7 +4506,7 @@ graph LR
 - `time` (go_module) — graph/memstore_write.go:7
 - `time` (go_module) — graph/nodes_table_reader.go:11
 - `time` (go_module) — graph/sqlite.go:8
-- `time` (go_module) — graph/sqlite_graph.go:12
+- `time` (go_module) — graph/sqlite_graph.go:11
 - `time` (go_module) — graph/store.go:14
 - `time` (go_module) — graph/store_local.go:13
 - `time` (go_module) — graph/writable_graph.go:7
@@ -9259,7 +9258,6 @@ graph LR
 - `github.com/agentic-research/mache/graph.components` (go_package_symbol) — graph/community.go
 - `github.com/agentic-research/mache/graph.computeModularity` (go_package_symbol) — graph/community.go
 - `github.com/agentic-research/mache/graph.content` (go_package_symbol) — graph/sqlite_graph.go
-- `github.com/agentic-research/mache/graph.contentSize` (go_package_symbol) — graph/sqlite_graph.go
 - `github.com/agentic-research/mache/graph.count` (go_package_symbol) — graph/sqlite_graph.go
 - `github.com/agentic-research/mache/graph.count` (go_package_symbol) — graph/writable_graph.go
 - `github.com/agentic-research/mache/graph.data` (go_package_symbol) — graph/memstore.go
@@ -9424,6 +9422,7 @@ graph LR
 - `github.com/agentic-research/mache/graph.sentinelSQLPattern` (go_package_symbol) — graph/sentinel.go
 - `github.com/agentic-research/mache/graph.setNestedField` (go_package_symbol) — graph/sqlite_graph_scan.go
 - `github.com/agentic-research/mache/graph.size` (go_package_symbol) — graph/nodes_table_reader.go
+- `github.com/agentic-research/mache/graph.size` (go_package_symbol) — graph/sqlite_graph.go
 - `github.com/agentic-research/mache/graph.sourceID` (go_package_symbol) — graph/composite.go
 - `github.com/agentic-research/mache/graph.sourceID` (go_package_symbol) — graph/memstore_callees.go
 - `github.com/agentic-research/mache/graph.sourceID` (go_package_symbol) — graph/refs_resolve.go
@@ -11708,6 +11707,7 @@ graph LR
 - `github.com/agentic-research/mache/internal/smells.findSmellsSourceID` (go_package_symbol) — internal/smells/find_smells_cli.go
 - `github.com/agentic-research/mache/internal/smells.findSmellsTags` (go_package_symbol) — internal/smells/find_smells_cli.go
 - `github.com/agentic-research/mache/internal/smells.findSmellsWriteBaseline` (go_package_symbol) — internal/smells/find_smells_cli.go
+- `github.com/agentic-research/mache/internal/smells.findingSite` (go_package_symbol) — internal/smells/smell_ratchet.go
 - `github.com/agentic-research/mache/internal/smells.findings` (go_package_symbol) — internal/smells/find_clones.go
 - `github.com/agentic-research/mache/internal/smells.fromDeclaration` (go_package_symbol) — internal/smells/find_clones.go
 - `github.com/agentic-research/mache/internal/smells.gateDecision` (go_package_symbol) — internal/smells/find_smells_cli.go
@@ -11750,6 +11750,7 @@ graph LR
 - `github.com/agentic-research/mache/internal/smells.newSmellResponse` (go_package_symbol) — internal/smells/smell_findings.go
 - `github.com/agentic-research/mache/internal/smells.newSourceReader` (go_package_symbol) — internal/smells/smell_findings.go
 - `github.com/agentic-research/mache/internal/smells.noSmellLimit` (go_package_symbol) — internal/smells/smell_findings.go
+- `github.com/agentic-research/mache/internal/smells.onlyNewDebt` (go_package_symbol) — internal/smells/smell_ratchet.go
 - `github.com/agentic-research/mache/internal/smells.openSmellDB` (go_package_symbol) — internal/smells/find_smells_run.go
 - `github.com/agentic-research/mache/internal/smells.openSmellScan` (go_package_symbol) — internal/smells/smell_connection.go
 - `github.com/agentic-research/mache/internal/smells.order` (go_package_symbol) — internal/smells/smell_ratchet.go
@@ -11769,6 +11770,7 @@ graph LR
 - `github.com/agentic-research/mache/internal/smells.r` (go_package_symbol) — internal/smells/smell_findings.go
 - `github.com/agentic-research/mache/internal/smells.ratchetErr` (go_package_symbol) — internal/smells/find_smells_cli.go
 - `github.com/agentic-research/mache/internal/smells.ratchetKey` (go_package_symbol) — internal/smells/smell_ratchet.go
+- `github.com/agentic-research/mache/internal/smells.raw` (go_package_symbol) — internal/smells/smell_findings.go
 - `github.com/agentic-research/mache/internal/smells.readCopies` (go_package_symbol) — internal/smells/find_clones_diff.go
 - `github.com/agentic-research/mache/internal/smells.readCopy` (go_package_symbol) — internal/smells/find_clones_diff.go
 - `github.com/agentic-research/mache/internal/smells.refuseOnOpaqueIDs` (go_package_symbol) — internal/smells/smell_findings.go
@@ -11840,7 +11842,10 @@ graph LR
 - `github.com/agentic-research/mache/internal/smells.validateSmellRule` (go_package_symbol) — internal/smells/serve_find_smells_load.go
 - `github.com/agentic-research/mache/internal/smells.vendoredPrefixes` (go_package_symbol) — internal/smells/smell_vendored.go
 - `github.com/agentic-research/mache/internal/smells.vendoredViewSQL` (go_package_symbol) — internal/smells/smell_vendored.go
+- `github.com/agentic-research/mache/internal/smells.viewForRawTable` (go_package_symbol) — internal/smells/smell_findings.go
+- `github.com/agentic-research/mache/internal/smells.views` (go_package_symbol) — internal/smells/smell_findings.go
 - `github.com/agentic-research/mache/internal/smells.withSnippets` (go_package_symbol) — internal/smells/find_clones.go
+- `github.com/agentic-research/mache/internal/smells.withViewHint` (go_package_symbol) — internal/smells/smell_findings.go
 - `github.com/agentic-research/mache/internal/smells.writeBaseline` (go_package_symbol) — internal/smells/smell_ratchet.go
 - `github.com/agentic-research/mache/internal/sqlcount.DriverName` (go_package_symbol) — internal/sqlcount/sqlcount.go
 - `github.com/agentic-research/mache/internal/sqlcount.OpenReadCounted` (go_package_symbol) — internal/sqlcount/reads.go
