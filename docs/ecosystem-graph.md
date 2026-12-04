@@ -1,8 +1,8 @@
 # assay map
 
 - Resolved edges: 146
-- External dependencies: 4599
-- Dangling producers: 10713
+- External dependencies: 4591
+- Dangling producers: 10717
 
 ## Graph
 
@@ -63,6 +63,7 @@ graph LR
 - `base64` (cargo_crate) — /home/runner/work/_temp/ecosystem/cloister/rs/crates/cas/Cargo.toml:116
 - `base64` (cargo_crate) — /home/runner/work/_temp/ecosystem/cloister/tools/harness-sandbox/Cargo.toml:52
 - `base64` (cargo_crate) — /home/runner/work/_temp/ecosystem/ley-line-open/rs/ll-open/cli-lib/Cargo.toml:104
+- `base64` (cargo_crate) — /home/runner/work/_temp/ecosystem/ley-line-open/rs/ll-open/cli/Cargo.toml:74
 - `base64` (cargo_crate) — /home/runner/work/_temp/ecosystem/ley-line-open/rs/ll-open/envelope/Cargo.toml:42
 - `base64` (cargo_crate) — /home/runner/work/_temp/ecosystem/ley-line-open/rs/ll-open/runtime/Cargo.toml:17
 - `base64` (cargo_crate) — /home/runner/work/_temp/ecosystem/ley-line-open/rs/ll-open/sign/Cargo.toml:191
@@ -87,7 +88,7 @@ graph LR
 - `blake3` (cargo_crate) — /home/runner/work/_temp/ecosystem/ley-line-open/rs/ll-open/cache/Cargo.toml:16
 - `blake3` (cargo_crate) — /home/runner/work/_temp/ecosystem/ley-line-open/rs/ll-open/cas-ffi/Cargo.toml:28
 - `blake3` (cargo_crate) — /home/runner/work/_temp/ecosystem/ley-line-open/rs/ll-open/cli-lib/Cargo.toml:72
-- `blake3` (cargo_crate) — /home/runner/work/_temp/ecosystem/ley-line-open/rs/ll-open/cli/Cargo.toml:66
+- `blake3` (cargo_crate) — /home/runner/work/_temp/ecosystem/ley-line-open/rs/ll-open/cli/Cargo.toml:82
 - `blake3` (cargo_crate) — /home/runner/work/_temp/ecosystem/ley-line-open/rs/ll-open/fs/Cargo.toml:47
 - `blake3` (cargo_crate) — /home/runner/work/_temp/ecosystem/ley-line-open/rs/ll-open/hdc/Cargo.toml:11
 - `blake3` (cargo_crate) — /home/runner/work/_temp/ecosystem/ley-line-open/rs/ll-open/krun-worker/Cargo.toml:27
@@ -326,6 +327,7 @@ graph LR
 - `serde` (cargo_crate) — /home/runner/work/_temp/ecosystem/ley-line-open/rs/ll-core/mcp-descriptor/Cargo.toml:19
 - `serde` (cargo_crate) — /home/runner/work/_temp/ecosystem/ley-line-open/rs/ll-core/schema-capnp/Cargo.toml:24
 - `serde` (cargo_crate) — /home/runner/work/_temp/ecosystem/ley-line-open/rs/ll-open/cli-lib/Cargo.toml:100
+- `serde` (cargo_crate) — /home/runner/work/_temp/ecosystem/ley-line-open/rs/ll-open/cli/Cargo.toml:72
 - `serde` (cargo_crate) — /home/runner/work/_temp/ecosystem/ley-line-open/rs/ll-open/envelope/Cargo.toml:37
 - `serde` (cargo_crate) — /home/runner/work/_temp/ecosystem/ley-line-open/rs/ll-open/fs/Cargo.toml:50
 - `serde` (cargo_crate) — /home/runner/work/_temp/ecosystem/ley-line-open/rs/ll-open/lsp/Cargo.toml:12
@@ -355,7 +357,7 @@ graph LR
 - `serde_json` (cargo_crate) — /home/runner/work/_temp/ecosystem/ley-line-open/rs/ll-open/cas-ffi/Cargo.toml:36
 - `serde_json` (cargo_crate) — /home/runner/work/_temp/ecosystem/ley-line-open/rs/ll-open/chat-embed/Cargo.toml:16
 - `serde_json` (cargo_crate) — /home/runner/work/_temp/ecosystem/ley-line-open/rs/ll-open/cli-lib/Cargo.toml:101
-- `serde_json` (cargo_crate) — /home/runner/work/_temp/ecosystem/ley-line-open/rs/ll-open/cli/Cargo.toml:79
+- `serde_json` (cargo_crate) — /home/runner/work/_temp/ecosystem/ley-line-open/rs/ll-open/cli/Cargo.toml:73
 - `serde_json` (cargo_crate) — /home/runner/work/_temp/ecosystem/ley-line-open/rs/ll-open/envelope/Cargo.toml:38
 - `serde_json` (cargo_crate) — /home/runner/work/_temp/ecosystem/ley-line-open/rs/ll-open/fs/Cargo.toml:51
 - `serde_json` (cargo_crate) — /home/runner/work/_temp/ecosystem/ley-line-open/rs/ll-open/krun-worker/Cargo.toml:19
@@ -412,7 +414,7 @@ graph LR
 - `tempfile` (cargo_crate) — /home/runner/work/_temp/ecosystem/ley-line-open/rs/ll-core/schema-spec/Cargo.toml:41
 - `tempfile` (cargo_crate) — /home/runner/work/_temp/ecosystem/ley-line-open/rs/ll-open/cas-ffi/Cargo.toml:38
 - `tempfile` (cargo_crate) — /home/runner/work/_temp/ecosystem/ley-line-open/rs/ll-open/cli-lib/Cargo.toml:114
-- `tempfile` (cargo_crate) — /home/runner/work/_temp/ecosystem/ley-line-open/rs/ll-open/cli/Cargo.toml:80
+- `tempfile` (cargo_crate) — /home/runner/work/_temp/ecosystem/ley-line-open/rs/ll-open/cli/Cargo.toml:86
 - `tempfile` (cargo_crate) — /home/runner/work/_temp/ecosystem/ley-line-open/rs/ll-open/fs/Cargo.toml:63
 - `tempfile` (cargo_crate) — /home/runner/work/_temp/ecosystem/ley-line-open/rs/ll-open/hdc/Cargo.toml:15
 - `tempfile` (cargo_crate) — /home/runner/work/_temp/ecosystem/ley-line-open/rs/ll-open/krun-worker/Cargo.toml:44
@@ -562,14 +564,14 @@ graph LR
 - `capnp` (cli_binary) — .github/workflows/cloister-schema-go.yml:58
 - `capnp` (cli_binary) — .github/workflows/generated-drift.yml:84
 - `cargo` (cli_binary) — .github/workflows/bead-diff.yml:65
-- `cargo` (cli_binary) — .github/workflows/ci.yml:316
+- `cargo` (cli_binary) — .github/workflows/ci.yml:339
 - `cargo` (cli_binary) — .github/workflows/coverage.yml:44
 - `cargo` (cli_binary) — .github/workflows/mutants.yml:70
 - `cargo` (cli_binary) — .github/workflows/publish-crates.yml:138
 - `cargo` (cli_binary) — .github/workflows/release.yml:90
 - `cargo` (cli_binary) — .github/workflows/release.yml:127
 - `certificate_validity:` (cli_binary) — .github/workflows/oidc-signing.yml:72
-- `chmod` (cli_binary) — .github/workflows/ci.yml:616
+- `chmod` (cli_binary) — .github/workflows/ci.yml:640
 - `chmod` (cli_binary) — .github/workflows/openssl.yml:35
 - `chmod` (cli_binary) — .github/workflows/release.yml:157
 - `codesign` (cli_binary) — .github/workflows/release-dryrun.yml:305
@@ -581,20 +583,20 @@ graph LR
 - `cosign` (cli_binary) — .github/workflows/release.yml:166
 - `cosign` (cli_binary) — .github/workflows/release.yml:201
 - `curl` (cli_binary) — .github/workflows/ci.yml:59
-- `curl` (cli_binary) — .github/workflows/ci.yml:790
+- `curl` (cli_binary) — .github/workflows/ci.yml:814
 - `curl` (cli_binary) — .github/workflows/release.yml:154
-- `docker` (cli_binary) — .github/workflows/ci.yml:441
+- `docker` (cli_binary) — .github/workflows/ci.yml:465
 - `docker` (cli_binary) — .github/workflows/release-dryrun.yml:231
 - `docker` (cli_binary) — .github/workflows/release.yml:167
 - `enabled:` (cli_binary) — .github/workflows/oidc-signing.yml:73
-- `gh` (cli_binary) — .github/workflows/ci.yml:612
+- `gh` (cli_binary) — .github/workflows/ci.yml:636
 - `gh` (cli_binary) — .github/workflows/coverage.yml:92
 - `gh` (cli_binary) — .github/workflows/release-cli.yml:71
 - `gh` (cli_binary) — .github/workflows/release.yml:211
 - `gh` (cli_binary) — .github/workflows/release.yml:315
 - `gh` (cli_binary) — .github/workflows/sync-integration.yml:157
 - `git` (cli_binary) — .github/workflows/assay-ecosystem.yml:49
-- `git` (cli_binary) — .github/workflows/ci.yml:737
+- `git` (cli_binary) — .github/workflows/ci.yml:761
 - `git` (cli_binary) — .github/workflows/coverage.yml:73
 - `git` (cli_binary) — .github/workflows/mutants.yml:91
 - `git` (cli_binary) — .github/workflows/sync-integration.yml:101
@@ -617,15 +619,15 @@ graph LR
 - `gosec` (cli_binary) — .github/workflows/ci.yml:192
 - `govulncheck` (cli_binary) — .github/workflows/ci.yml:119
 - `grep` (cli_binary) — .github/workflows/ci.yml:50
-- `grep` (cli_binary) — .github/workflows/ci.yml:697
+- `grep` (cli_binary) — .github/workflows/ci.yml:721
 - `grep` (cli_binary) — .github/workflows/lfs-guard.yml:57
 - `grep` (cli_binary) — .github/workflows/publish-dpop.yml:134
 - `grep` (cli_binary) — .github/workflows/release-dryrun.yml:296
 - `issuer_url:` (cli_binary) — .github/workflows/oidc-signing.yml:70
-- `kind` (cli_binary) — .github/workflows/ci.yml:380
-- `kubectl` (cli_binary) — .github/workflows/ci.yml:381
+- `kind` (cli_binary) — .github/workflows/ci.yml:404
+- `kubectl` (cli_binary) — .github/workflows/ci.yml:405
 - `name:` (cli_binary) — .github/workflows/oidc-signing.yml:69
-- `node` (cli_binary) — .github/workflows/ci.yml:662
+- `node` (cli_binary) — .github/workflows/ci.yml:686
 - `node` (cli_binary) — .github/workflows/release-cli.yml:58
 - `npm` (cli_binary) — .github/workflows/publish-dpop.yml:167
 - `openssl` (cli_binary) — .github/workflows/oidc-signing.yml:47
@@ -633,7 +635,7 @@ graph LR
 - `pip` (cli_binary) — .github/workflows/ci.yml:37
 - `pip3` (cli_binary) — .github/workflows/release.yml:126
 - `pip3` (cli_binary) — .github/workflows/release.yml:234
-- `pnpm` (cli_binary) — .github/workflows/ci.yml:658
+- `pnpm` (cli_binary) — .github/workflows/ci.yml:682
 - `pnpm` (cli_binary) — .github/workflows/generated-drift.yml:88
 - `pnpm` (cli_binary) — .github/workflows/publish-dpop.yml:63
 - `pnpm` (cli_binary) — .github/workflows/release-cli.yml:54
@@ -689,7 +691,7 @@ graph LR
 - `test_execution_schema_asset.sh` (cli_binary) — .github/workflows/release-dryrun.yml:157
 - `test_openssl_verify.sh` (cli_binary) — .github/workflows/openssl.yml:42
 - `test_sig1_http_integration.sh` (cli_binary) — .github/workflows/ci.yml:89
-- `unzip` (cli_binary) — .github/workflows/ci.yml:792
+- `unzip` (cli_binary) — .github/workflows/ci.yml:816
 - `uv` (cli_binary) — .github/workflows/interlace-spec-drift.yml:113
 - `wc` (cli_binary) — .github/workflows/mutants.yml:92
 - `{` (cli_binary) — .github/workflows/oidc-signing.yml:52
@@ -697,7 +699,6 @@ graph LR
 - `}` (cli_binary) — .github/workflows/publish-dpop.yml:137
 - `}` (cli_binary) — .github/workflows/release-dryrun.yml:186
 - `cgr.dev/chainguard/static` (container_image) — image.Dockerfile:43
-- `cloister:0.1.0` (container_image) — /home/runner/work/_temp/ecosystem/cloister/cluster.capnp:31
 - `docker.io/library/alpine` (container_image) — demo/http-auth/Dockerfile:18
 - `docker.io/library/golang` (container_image) — Dockerfile:1
 - `docker.io/library/golang` (container_image) — demo/http-auth/Dockerfile:2
@@ -712,9 +713,6 @@ graph LR
 - `gcr.io/distroless/static-debian12` (container_image) — Dockerfile:10
 - `gcr.io/distroless/static-debian12` (container_image) — image.Dockerfile:32
 - `gcr.io/distroless/static-debian12` (container_image) — tools/dolt-grpc-demo/Dockerfile:14
-- `mache:0.8.0` (container_image) — /home/runner/work/_temp/ecosystem/cloister/cluster.capnp:68
-- `notme:0.1.0` (container_image) — /home/runner/work/_temp/ecosystem/cloister/cluster.capnp:50
-- `rosary:0.2.0` (container_image) — /home/runner/work/_temp/ecosystem/cloister/cluster.capnp:86
 - `C` (go_module) — touchid/touchid_signer.go:72
 - `al.essio.dev/pkg/shellescape` (go_module) — /home/runner/work/_temp/ecosystem/signet/go.mod:29
 - `archive/zip` (go_module) — internal/materialize/materialize.go:4
@@ -4616,16 +4614,10 @@ graph LR
 - `unsafe` (go_module) — pkg/crypto/keys/zeroize.go:6
 - `unsafe` (go_module) — tools/dolt-grpc-demo/ordersv1/orders.pb.go:14
 - `unsafe` (go_module) — touchid/touchid_signer.go:82
+- `KEK_HELPER` (service) — /home/runner/work/_temp/ecosystem/cloister/config.capnp:231
+- `LSP_MCP` (service) — /home/runner/work/_temp/ecosystem/cloister/config.capnp:222
 - `billing` (service) — /home/runner/work/_temp/ecosystem/cloister/test/fixtures/terraform/wrangler.toml:12
-- `companion-mcp` (service) — /home/runner/work/_temp/ecosystem/cloister/config.capnp:241
-- `kek-helper` (service) — /home/runner/work/_temp/ecosystem/cloister/config.capnp:248
-- `llo-mcp` (service) — /home/runner/work/_temp/ecosystem/cloister/config.capnp:235
-- `mache` (service) — /home/runner/work/_temp/ecosystem/cloister/cluster.capnp:98
 - `mache` (service) — /home/runner/work/_temp/ecosystem/cloister/test/fixtures/terraform/wrangler.toml:8
-- `mache-mcp` (service) — /home/runner/work/_temp/ecosystem/cloister/config.capnp:232
-- `notme-identity` (service) — /home/runner/work/_temp/ecosystem/cloister/cluster.capnp:108
-- `rosary` (service) — /home/runner/work/_temp/ecosystem/cloister/cluster.capnp:103
-- `rosary-mcp` (service) — /home/runner/work/_temp/ecosystem/cloister/config.capnp:238
 
 ## Dangling producers
 
@@ -7392,6 +7384,7 @@ graph LR
 - `StatusResponse.HasHeadSha` (go_package_symbol) — clients/go/leyline-schema/daemon/daemon.capnp.go
 - `StatusResponse.HasPhase` (go_package_symbol) — clients/go/leyline-schema/daemon/daemon.capnp.go
 - `StatusResponse.HasSourceRoot` (go_package_symbol) — clients/go/leyline-schema/daemon/daemon.capnp.go
+- `StatusResponse.HasStoreRoot` (go_package_symbol) — clients/go/leyline-schema/daemon/daemon.capnp.go
 - `StatusResponse.HeadSha` (go_package_symbol) — clients/go/leyline-schema/daemon/daemon.capnp.go
 - `StatusResponse.HeadShaBytes` (go_package_symbol) — clients/go/leyline-schema/daemon/daemon.capnp.go
 - `StatusResponse.IsValid` (go_package_symbol) — clients/go/leyline-schema/daemon/daemon.capnp.go
@@ -7416,8 +7409,11 @@ graph LR
 - `StatusResponse.SetPhase` (go_package_symbol) — clients/go/leyline-schema/daemon/daemon.capnp.go
 - `StatusResponse.SetRootPublished` (go_package_symbol) — clients/go/leyline-schema/daemon/daemon.capnp.go
 - `StatusResponse.SetSourceRoot` (go_package_symbol) — clients/go/leyline-schema/daemon/daemon.capnp.go
+- `StatusResponse.SetStoreRoot` (go_package_symbol) — clients/go/leyline-schema/daemon/daemon.capnp.go
 - `StatusResponse.SourceRoot` (go_package_symbol) — clients/go/leyline-schema/daemon/daemon.capnp.go
 - `StatusResponse.SourceRootBytes` (go_package_symbol) — clients/go/leyline-schema/daemon/daemon.capnp.go
+- `StatusResponse.StoreRoot` (go_package_symbol) — clients/go/leyline-schema/daemon/daemon.capnp.go
+- `StatusResponse.StoreRootBytes` (go_package_symbol) — clients/go/leyline-schema/daemon/daemon.capnp.go
 - `StatusResponse.String` (go_package_symbol) — clients/go/leyline-schema/daemon/daemon.capnp.go
 - `StatusResponse.ToPtr` (go_package_symbol) — clients/go/leyline-schema/daemon/daemon.capnp.go
 - `StatusResponse_Future` (go_package_symbol) — clients/go/leyline-schema/daemon/daemon.capnp.go
