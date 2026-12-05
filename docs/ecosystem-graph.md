@@ -2,7 +2,7 @@
 
 - Resolved edges: 146
 - External dependencies: 4591
-- Dangling producers: 10717
+- Dangling producers: 10719
 
 ## Graph
 
@@ -4614,8 +4614,8 @@ graph LR
 - `unsafe` (go_module) — pkg/crypto/keys/zeroize.go:6
 - `unsafe` (go_module) — tools/dolt-grpc-demo/ordersv1/orders.pb.go:14
 - `unsafe` (go_module) — touchid/touchid_signer.go:82
-- `KEK_HELPER` (service) — /home/runner/work/_temp/ecosystem/cloister/config.capnp:231
-- `LSP_MCP` (service) — /home/runner/work/_temp/ecosystem/cloister/config.capnp:222
+- `KEK_HELPER` (service) — /home/runner/work/_temp/ecosystem/cloister/config.capnp:235
+- `LSP_MCP` (service) — /home/runner/work/_temp/ecosystem/cloister/config.capnp:226
 - `billing` (service) — /home/runner/work/_temp/ecosystem/cloister/test/fixtures/terraform/wrangler.toml:12
 - `mache` (service) — /home/runner/work/_temp/ecosystem/cloister/test/fixtures/terraform/wrangler.toml:8
 
@@ -8215,6 +8215,7 @@ graph LR
 - `github.com/agentic-research/cloister/pkg/cluster.BodyFieldSpec` (go_package_symbol) — pkg/cluster/cluster.go
 - `github.com/agentic-research/cloister/pkg/cluster.Bundle` (go_package_symbol) — pkg/cluster/cluster.go
 - `github.com/agentic-research/cloister/pkg/cluster.BundleKindUnion` (go_package_symbol) — pkg/cluster/cluster.go
+- `github.com/agentic-research/cloister/pkg/cluster.BundleLimits` (go_package_symbol) — pkg/cluster/cluster.go
 - `github.com/agentic-research/cloister/pkg/cluster.Cluster` (go_package_symbol) — pkg/cluster/cluster.go
 - `github.com/agentic-research/cloister/pkg/cluster.ClusterMetadata` (go_package_symbol) — pkg/cluster/cluster.go
 - `github.com/agentic-research/cloister/pkg/cluster.Confinement` (go_package_symbol) — pkg/cluster/cluster.go
@@ -8247,6 +8248,7 @@ graph LR
 - `github.com/agentic-research/cloister/pkg/cluster.McpRouteSpec` (go_package_symbol) — pkg/cluster/cluster.go
 - `github.com/agentic-research/cloister/pkg/cluster.McpTool` (go_package_symbol) — pkg/cluster/cluster.go
 - `github.com/agentic-research/cloister/pkg/cluster.PlacementPort` (go_package_symbol) — pkg/cluster/cluster.go
+- `github.com/agentic-research/cloister/pkg/cluster.PlacementSecret` (go_package_symbol) — pkg/cluster/cluster.go
 - `github.com/agentic-research/cloister/pkg/cluster.PlacementSpec` (go_package_symbol) — pkg/cluster/cluster.go
 - `github.com/agentic-research/cloister/pkg/cluster.PortSpec` (go_package_symbol) — pkg/cluster/cluster.go
 - `github.com/agentic-research/cloister/pkg/cluster.QueryParamSpec` (go_package_symbol) — pkg/cluster/cluster.go
