@@ -1,7 +1,7 @@
 # assay map
 
 - Resolved edges: 146
-- External dependencies: 4591
+- External dependencies: 4589
 - Dangling producers: 10719
 
 ## Graph
@@ -549,11 +549,11 @@ graph LR
 - `EOF` (cli_binary) — .github/workflows/oidc-signing.yml:62
 - `apt-get` (cli_binary) — .github/workflows/bead-diff.yml:58
 - `apt-get` (cli_binary) — .github/workflows/ci.yml:25
-- `apt-get` (cli_binary) — .github/workflows/ci.yml:84
+- `apt-get` (cli_binary) — .github/workflows/ci.yml:101
 - `apt-get` (cli_binary) — .github/workflows/ci.yml:123
 - `apt-get` (cli_binary) — .github/workflows/cloister-schema-go.yml:56
 - `apt-get` (cli_binary) — .github/workflows/coverage.yml:35
-- `apt-get` (cli_binary) — .github/workflows/generated-drift.yml:82
+- `apt-get` (cli_binary) — .github/workflows/generated-drift.yml:90
 - `apt-get` (cli_binary) — .github/workflows/mutants.yml:61
 - `apt-get` (cli_binary) — .github/workflows/openssl.yml:24
 - `apt-get` (cli_binary) — .github/workflows/release.yml:56
@@ -562,41 +562,39 @@ graph LR
 - `break` (cli_binary) — .github/workflows/oidc-signing.yml:86
 - `brew` (cli_binary) — .github/workflows/release.yml:67
 - `capnp` (cli_binary) — .github/workflows/cloister-schema-go.yml:58
-- `capnp` (cli_binary) — .github/workflows/generated-drift.yml:84
+- `capnp` (cli_binary) — .github/workflows/generated-drift.yml:92
 - `cargo` (cli_binary) — .github/workflows/bead-diff.yml:65
-- `cargo` (cli_binary) — .github/workflows/ci.yml:348
+- `cargo` (cli_binary) — .github/workflows/ci.yml:359
 - `cargo` (cli_binary) — .github/workflows/coverage.yml:44
 - `cargo` (cli_binary) — .github/workflows/mutants.yml:70
 - `cargo` (cli_binary) — .github/workflows/publish-crates.yml:138
 - `cargo` (cli_binary) — .github/workflows/release.yml:90
 - `cargo` (cli_binary) — .github/workflows/release.yml:127
 - `certificate_validity:` (cli_binary) — .github/workflows/oidc-signing.yml:72
-- `chmod` (cli_binary) — .github/workflows/ci.yml:652
+- `chmod` (cli_binary) — .github/workflows/ci.yml:663
 - `chmod` (cli_binary) — .github/workflows/openssl.yml:35
 - `chmod` (cli_binary) — .github/workflows/release.yml:157
 - `codesign` (cli_binary) — .github/workflows/release-dryrun.yml:305
 - `codesign` (cli_binary) — .github/workflows/release.yml:106
 - `codesign` (cli_binary) — .github/workflows/release.yml:112
 - `config:` (cli_binary) — .github/workflows/oidc-signing.yml:68
-- `corepack` (cli_binary) — .github/workflows/ci.yml:49
-- `corepack` (cli_binary) — .github/workflows/release-cli.yml:49
 - `cosign` (cli_binary) — .github/workflows/release.yml:166
 - `cosign` (cli_binary) — .github/workflows/release.yml:201
 - `curl` (cli_binary) — .github/workflows/ci.yml:59
-- `curl` (cli_binary) — .github/workflows/ci.yml:826
+- `curl` (cli_binary) — .github/workflows/ci.yml:851
 - `curl` (cli_binary) — .github/workflows/release.yml:154
-- `docker` (cli_binary) — .github/workflows/ci.yml:477
+- `docker` (cli_binary) — .github/workflows/ci.yml:488
 - `docker` (cli_binary) — .github/workflows/release-dryrun.yml:231
 - `docker` (cli_binary) — .github/workflows/release.yml:167
 - `enabled:` (cli_binary) — .github/workflows/oidc-signing.yml:73
-- `gh` (cli_binary) — .github/workflows/ci.yml:648
+- `gh` (cli_binary) — .github/workflows/ci.yml:659
 - `gh` (cli_binary) — .github/workflows/coverage.yml:92
-- `gh` (cli_binary) — .github/workflows/release-cli.yml:71
+- `gh` (cli_binary) — .github/workflows/release-cli.yml:73
 - `gh` (cli_binary) — .github/workflows/release.yml:211
 - `gh` (cli_binary) — .github/workflows/release.yml:315
 - `gh` (cli_binary) — .github/workflows/sync-integration.yml:157
 - `git` (cli_binary) — .github/workflows/assay-ecosystem.yml:49
-- `git` (cli_binary) — .github/workflows/ci.yml:773
+- `git` (cli_binary) — .github/workflows/ci.yml:792
 - `git` (cli_binary) — .github/workflows/coverage.yml:73
 - `git` (cli_binary) — .github/workflows/mutants.yml:91
 - `git` (cli_binary) — .github/workflows/sync-integration.yml:101
@@ -619,27 +617,27 @@ graph LR
 - `gosec` (cli_binary) — .github/workflows/ci.yml:192
 - `govulncheck` (cli_binary) — .github/workflows/ci.yml:119
 - `grep` (cli_binary) — .github/workflows/ci.yml:50
-- `grep` (cli_binary) — .github/workflows/ci.yml:733
+- `grep` (cli_binary) — .github/workflows/ci.yml:746
 - `grep` (cli_binary) — .github/workflows/lfs-guard.yml:57
 - `grep` (cli_binary) — .github/workflows/publish-dpop.yml:134
 - `grep` (cli_binary) — .github/workflows/release-dryrun.yml:296
 - `issuer_url:` (cli_binary) — .github/workflows/oidc-signing.yml:70
-- `kind` (cli_binary) — .github/workflows/ci.yml:416
-- `kubectl` (cli_binary) — .github/workflows/ci.yml:417
+- `kind` (cli_binary) — .github/workflows/ci.yml:427
+- `kubectl` (cli_binary) — .github/workflows/ci.yml:428
 - `name:` (cli_binary) — .github/workflows/oidc-signing.yml:69
-- `node` (cli_binary) — .github/workflows/ci.yml:698
-- `node` (cli_binary) — .github/workflows/release-cli.yml:58
+- `node` (cli_binary) — .github/workflows/ci.yml:711
+- `node` (cli_binary) — .github/workflows/release-cli.yml:60
 - `npm` (cli_binary) — .github/workflows/publish-dpop.yml:167
 - `openssl` (cli_binary) — .github/workflows/oidc-signing.yml:47
 - `openssl` (cli_binary) — .github/workflows/openssl.yml:26
 - `pip` (cli_binary) — .github/workflows/ci.yml:37
 - `pip3` (cli_binary) — .github/workflows/release.yml:126
 - `pip3` (cli_binary) — .github/workflows/release.yml:234
-- `pnpm` (cli_binary) — .github/workflows/ci.yml:694
-- `pnpm` (cli_binary) — .github/workflows/generated-drift.yml:88
+- `pnpm` (cli_binary) — .github/workflows/ci.yml:707
+- `pnpm` (cli_binary) — .github/workflows/generated-drift.yml:96
 - `pnpm` (cli_binary) — .github/workflows/publish-dpop.yml:63
-- `pnpm` (cli_binary) — .github/workflows/release-cli.yml:54
-- `printf` (cli_binary) — .github/workflows/ci.yml:218
+- `pnpm` (cli_binary) — .github/workflows/release-cli.yml:56
+- `printf` (cli_binary) — .github/workflows/ci.yml:229
 - `printf` (cli_binary) — .github/workflows/coverage.yml:85
 - `printf` (cli_binary) — .github/workflows/release-dryrun.yml:183
 - `providers:` (cli_binary) — .github/workflows/oidc-signing.yml:66
@@ -649,7 +647,7 @@ graph LR
 - `rsry` (cli_binary) — .github/workflows/bead-diff.yml:74
 - `rsry` (cli_binary) — .github/workflows/release.yml:101
 - `sed` (cli_binary) — .github/workflows/openssl.yml:50
-- `sha256sum` (cli_binary) — .github/workflows/release-cli.yml:63
+- `sha256sum` (cli_binary) — .github/workflows/release-cli.yml:65
 - `sha256sum` (cli_binary) — .github/workflows/release.yml:138
 - `sha256sum` (cli_binary) — .github/workflows/release.yml:271
 - `sign_krun_worker.sh` (cli_binary) — .github/workflows/release-dryrun.yml:303
@@ -666,14 +664,14 @@ graph LR
 - `task` (cli_binary) — .github/workflows/ci.yml:54
 - `task` (cli_binary) — .github/workflows/ci.yml:69
 - `task` (cli_binary) — .github/workflows/ci.yml:82
-- `task` (cli_binary) — .github/workflows/ci.yml:135
+- `task` (cli_binary) — .github/workflows/ci.yml:142
 - `task` (cli_binary) — .github/workflows/ci.yml:151
 - `task` (cli_binary) — .github/workflows/coverage.yml:48
 - `task` (cli_binary) — .github/workflows/docs.yml:53
 - `task` (cli_binary) — .github/workflows/e2e-fresh.yml:61
 - `task` (cli_binary) — .github/workflows/find-smells.yml:72
 - `task` (cli_binary) — .github/workflows/find-smells.yml:80
-- `task` (cli_binary) — .github/workflows/generated-drift.yml:99
+- `task` (cli_binary) — .github/workflows/generated-drift.yml:107
 - `task` (cli_binary) — .github/workflows/integration.yml:70
 - `task` (cli_binary) — .github/workflows/leyline-schema-go.yml:74
 - `task` (cli_binary) — .github/workflows/mutants.yml:71
@@ -691,7 +689,7 @@ graph LR
 - `test_execution_schema_asset.sh` (cli_binary) — .github/workflows/release-dryrun.yml:157
 - `test_openssl_verify.sh` (cli_binary) — .github/workflows/openssl.yml:42
 - `test_sig1_http_integration.sh` (cli_binary) — .github/workflows/ci.yml:89
-- `unzip` (cli_binary) — .github/workflows/ci.yml:828
+- `unzip` (cli_binary) — .github/workflows/ci.yml:853
 - `uv` (cli_binary) — .github/workflows/interlace-spec-drift.yml:113
 - `wc` (cli_binary) — .github/workflows/mutants.yml:92
 - `{` (cli_binary) — .github/workflows/oidc-signing.yml:52
