@@ -1,7 +1,7 @@
 # assay map
 
 - Resolved edges: 183
-- External dependencies: 4609
+- External dependencies: 4604
 - Dangling producers: 10725
 
 ## Graph
@@ -549,11 +549,8 @@ graph LR
 - `EOF` (cli_binary) — .github/workflows/oidc-signing.yml:62
 - `apt-get` (cli_binary) — .github/workflows/bead-diff.yml:58
 - `apt-get` (cli_binary) — .github/workflows/ci.yml:25
-- `apt-get` (cli_binary) — .github/workflows/ci.yml:107
 - `apt-get` (cli_binary) — .github/workflows/ci.yml:123
-- `apt-get` (cli_binary) — .github/workflows/cloister-schema-go.yml:56
 - `apt-get` (cli_binary) — .github/workflows/coverage.yml:35
-- `apt-get` (cli_binary) — .github/workflows/generated-drift.yml:92
 - `apt-get` (cli_binary) — .github/workflows/mutants.yml:61
 - `apt-get` (cli_binary) — .github/workflows/openssl.yml:24
 - `apt-get` (cli_binary) — .github/workflows/release.yml:56
@@ -561,17 +558,15 @@ graph LR
 - `bash` (cli_binary) — .github/workflows/ci.yml:51
 - `break` (cli_binary) — .github/workflows/oidc-signing.yml:86
 - `brew` (cli_binary) — .github/workflows/release.yml:67
-- `capnp` (cli_binary) — .github/workflows/cloister-schema-go.yml:58
-- `capnp` (cli_binary) — .github/workflows/generated-drift.yml:94
 - `cargo` (cli_binary) — .github/workflows/bead-diff.yml:65
-- `cargo` (cli_binary) — .github/workflows/ci.yml:355
+- `cargo` (cli_binary) — .github/workflows/ci.yml:364
 - `cargo` (cli_binary) — .github/workflows/coverage.yml:44
 - `cargo` (cli_binary) — .github/workflows/mutants.yml:70
 - `cargo` (cli_binary) — .github/workflows/publish-crates.yml:138
 - `cargo` (cli_binary) — .github/workflows/release.yml:90
 - `cargo` (cli_binary) — .github/workflows/release.yml:127
 - `certificate_validity:` (cli_binary) — .github/workflows/oidc-signing.yml:72
-- `chmod` (cli_binary) — .github/workflows/ci.yml:643
+- `chmod` (cli_binary) — .github/workflows/ci.yml:652
 - `chmod` (cli_binary) — .github/workflows/openssl.yml:35
 - `chmod` (cli_binary) — .github/workflows/release.yml:157
 - `codesign` (cli_binary) — .github/workflows/release-dryrun.yml:305
@@ -581,20 +576,20 @@ graph LR
 - `cosign` (cli_binary) — .github/workflows/release.yml:166
 - `cosign` (cli_binary) — .github/workflows/release.yml:201
 - `curl` (cli_binary) — .github/workflows/ci.yml:59
-- `curl` (cli_binary) — .github/workflows/ci.yml:849
+- `curl` (cli_binary) — .github/workflows/ci.yml:858
 - `curl` (cli_binary) — .github/workflows/release.yml:154
-- `docker` (cli_binary) — .github/workflows/ci.yml:484
+- `docker` (cli_binary) — .github/workflows/ci.yml:493
 - `docker` (cli_binary) — .github/workflows/release-dryrun.yml:231
 - `docker` (cli_binary) — .github/workflows/release.yml:167
 - `enabled:` (cli_binary) — .github/workflows/oidc-signing.yml:73
-- `gh` (cli_binary) — .github/workflows/ci.yml:639
+- `gh` (cli_binary) — .github/workflows/ci.yml:648
 - `gh` (cli_binary) — .github/workflows/coverage.yml:92
 - `gh` (cli_binary) — .github/workflows/release-cli.yml:73
 - `gh` (cli_binary) — .github/workflows/release.yml:211
 - `gh` (cli_binary) — .github/workflows/release.yml:315
 - `gh` (cli_binary) — .github/workflows/sync-integration.yml:157
 - `git` (cli_binary) — .github/workflows/assay-ecosystem.yml:49
-- `git` (cli_binary) — .github/workflows/ci.yml:790
+- `git` (cli_binary) — .github/workflows/ci.yml:799
 - `git` (cli_binary) — .github/workflows/coverage.yml:73
 - `git` (cli_binary) — .github/workflows/mutants.yml:91
 - `git` (cli_binary) — .github/workflows/sync-integration.yml:101
@@ -604,7 +599,7 @@ graph LR
 - `go` (cli_binary) — .github/workflows/ci.yml:31
 - `go` (cli_binary) — .github/workflows/ci.yml:64
 - `go` (cli_binary) — .github/workflows/ci.yml:79
-- `go` (cli_binary) — .github/workflows/cloister-schema-go.yml:64
+- `go` (cli_binary) — .github/workflows/cloister-schema-go.yml:65
 - `go` (cli_binary) — .github/workflows/docs.yml:50
 - `go` (cli_binary) — .github/workflows/find-smells.yml:66
 - `go` (cli_binary) — .github/workflows/integration.yml:65
@@ -617,15 +612,15 @@ graph LR
 - `gosec` (cli_binary) — .github/workflows/ci.yml:192
 - `govulncheck` (cli_binary) — .github/workflows/ci.yml:119
 - `grep` (cli_binary) — .github/workflows/ci.yml:50
-- `grep` (cli_binary) — .github/workflows/ci.yml:717
+- `grep` (cli_binary) — .github/workflows/ci.yml:726
 - `grep` (cli_binary) — .github/workflows/lfs-guard.yml:57
 - `grep` (cli_binary) — .github/workflows/publish-dpop.yml:134
 - `grep` (cli_binary) — .github/workflows/release-dryrun.yml:296
 - `issuer_url:` (cli_binary) — .github/workflows/oidc-signing.yml:70
-- `kind` (cli_binary) — .github/workflows/ci.yml:423
-- `kubectl` (cli_binary) — .github/workflows/ci.yml:424
+- `kind` (cli_binary) — .github/workflows/ci.yml:432
+- `kubectl` (cli_binary) — .github/workflows/ci.yml:433
 - `name:` (cli_binary) — .github/workflows/oidc-signing.yml:69
-- `node` (cli_binary) — .github/workflows/ci.yml:691
+- `node` (cli_binary) — .github/workflows/ci.yml:700
 - `node` (cli_binary) — .github/workflows/release-cli.yml:60
 - `npm` (cli_binary) — .github/workflows/publish-dpop.yml:167
 - `openssl` (cli_binary) — .github/workflows/oidc-signing.yml:47
@@ -633,16 +628,16 @@ graph LR
 - `pip` (cli_binary) — .github/workflows/ci.yml:37
 - `pip3` (cli_binary) — .github/workflows/release.yml:126
 - `pip3` (cli_binary) — .github/workflows/release.yml:234
-- `pnpm` (cli_binary) — .github/workflows/ci.yml:687
-- `pnpm` (cli_binary) — .github/workflows/generated-drift.yml:98
+- `pnpm` (cli_binary) — .github/workflows/ci.yml:696
+- `pnpm` (cli_binary) — .github/workflows/generated-drift.yml:97
 - `pnpm` (cli_binary) — .github/workflows/publish-dpop.yml:63
 - `pnpm` (cli_binary) — .github/workflows/release-cli.yml:56
-- `printf` (cli_binary) — .github/workflows/ci.yml:238
+- `printf` (cli_binary) — .github/workflows/ci.yml:245
 - `printf` (cli_binary) — .github/workflows/coverage.yml:85
 - `printf` (cli_binary) — .github/workflows/release-dryrun.yml:183
 - `providers:` (cli_binary) — .github/workflows/oidc-signing.yml:66
 - `python3` (cli_binary) — .github/workflows/ci.yml:161
-- `regen.sh` (cli_binary) — .github/workflows/cloister-schema-go.yml:69
+- `regen.sh` (cli_binary) — .github/workflows/cloister-schema-go.yml:70
 - `regen.sh` (cli_binary) — .github/workflows/leyline-schema-go.yml:84
 - `rsry` (cli_binary) — .github/workflows/bead-diff.yml:74
 - `rsry` (cli_binary) — .github/workflows/release.yml:101
@@ -665,13 +660,13 @@ graph LR
 - `task` (cli_binary) — .github/workflows/ci.yml:69
 - `task` (cli_binary) — .github/workflows/ci.yml:82
 - `task` (cli_binary) — .github/workflows/ci.yml:151
-- `task` (cli_binary) — .github/workflows/ci.yml:151
+- `task` (cli_binary) — .github/workflows/ci.yml:158
 - `task` (cli_binary) — .github/workflows/coverage.yml:48
 - `task` (cli_binary) — .github/workflows/docs.yml:53
 - `task` (cli_binary) — .github/workflows/e2e-fresh.yml:61
 - `task` (cli_binary) — .github/workflows/find-smells.yml:72
 - `task` (cli_binary) — .github/workflows/find-smells.yml:80
-- `task` (cli_binary) — .github/workflows/generated-drift.yml:110
+- `task` (cli_binary) — .github/workflows/generated-drift.yml:109
 - `task` (cli_binary) — .github/workflows/integration.yml:70
 - `task` (cli_binary) — .github/workflows/leyline-schema-go.yml:74
 - `task` (cli_binary) — .github/workflows/mutants.yml:71
@@ -689,7 +684,7 @@ graph LR
 - `test_execution_schema_asset.sh` (cli_binary) — .github/workflows/release-dryrun.yml:157
 - `test_openssl_verify.sh` (cli_binary) — .github/workflows/openssl.yml:42
 - `test_sig1_http_integration.sh` (cli_binary) — .github/workflows/ci.yml:89
-- `unzip` (cli_binary) — .github/workflows/ci.yml:851
+- `unzip` (cli_binary) — .github/workflows/ci.yml:860
 - `uv` (cli_binary) — .github/workflows/interlace-spec-drift.yml:113
 - `wc` (cli_binary) — .github/workflows/mutants.yml:92
 - `{` (cli_binary) — .github/workflows/oidc-signing.yml:52
@@ -4613,28 +4608,28 @@ graph LR
 - `unsafe` (go_module) — tools/dolt-grpc-demo/ordersv1/orders.pb.go:14
 - `unsafe` (go_module) — touchid/touchid_signer.go:82
 - `KEK_HELPER` (service) — /home/runner/work/_temp/ecosystem/cloister/config.capnp:286
-- `KEK_HELPER` (service) — /home/runner/work/_temp/ecosystem/cloister/gateway/config.capnp:322
-- `KEK_HELPER` (service) — /home/runner/work/_temp/ecosystem/cloister/recipes/agent-cluster/gateway/config.capnp:310
-- `KEK_HELPER` (service) — /home/runner/work/_temp/ecosystem/cloister/recipes/multi-tenant-smoke/gateway/config.capnp:302
-- `KEK_HELPER` (service) — /home/runner/work/_temp/ecosystem/cloister/recipes/oss-launch-minimal/gateway/config.capnp:298
-- `KEK_HELPER` (service) — /home/runner/work/_temp/ecosystem/cloister/recipes/rosary-dev/gateway/config.capnp:314
+- `KEK_HELPER` (service) — /home/runner/work/_temp/ecosystem/cloister/gateway/config.capnp:326
+- `KEK_HELPER` (service) — /home/runner/work/_temp/ecosystem/cloister/recipes/agent-cluster/gateway/config.capnp:314
+- `KEK_HELPER` (service) — /home/runner/work/_temp/ecosystem/cloister/recipes/multi-tenant-smoke/gateway/config.capnp:306
+- `KEK_HELPER` (service) — /home/runner/work/_temp/ecosystem/cloister/recipes/oss-launch-minimal/gateway/config.capnp:302
+- `KEK_HELPER` (service) — /home/runner/work/_temp/ecosystem/cloister/recipes/rosary-dev/gateway/config.capnp:318
 - `billing` (service) — /home/runner/work/_temp/ecosystem/cloister/test/fixtures/terraform/wrangler.toml:12
-- `cloister.CANONICAL_HOURS_MCP` (service) — /home/runner/work/_temp/ecosystem/cloister/gateway/config.capnp:314
-- `cloister.COMPANION` (service) — /home/runner/work/_temp/ecosystem/cloister/gateway/config.capnp:310
-- `cloister.COMPANION` (service) — /home/runner/work/_temp/ecosystem/cloister/recipes/agent-cluster/gateway/config.capnp:302
-- `cloister.LSP_MCP` (service) — /home/runner/work/_temp/ecosystem/cloister/gateway/config.capnp:312
-- `cloister.LSP_MCP` (service) — /home/runner/work/_temp/ecosystem/cloister/recipes/rosary-dev/gateway/config.capnp:306
-- `cloister.MACHE_MCP` (service) — /home/runner/work/_temp/ecosystem/cloister/gateway/config.capnp:304
-- `cloister.MACHE_MCP` (service) — /home/runner/work/_temp/ecosystem/cloister/recipes/agent-cluster/gateway/config.capnp:298
-- `cloister.MACHE_MCP` (service) — /home/runner/work/_temp/ecosystem/cloister/recipes/oss-launch-minimal/gateway/config.capnp:290
-- `cloister.MACHE_MCP` (service) — /home/runner/work/_temp/ecosystem/cloister/recipes/rosary-dev/gateway/config.capnp:300
-- `cloister.NOTME` (service) — /home/runner/work/_temp/ecosystem/cloister/gateway/config.capnp:308
-- `cloister.NOTME` (service) — /home/runner/work/_temp/ecosystem/cloister/recipes/agent-cluster/gateway/config.capnp:300
-- `cloister.NOTME` (service) — /home/runner/work/_temp/ecosystem/cloister/recipes/rosary-dev/gateway/config.capnp:304
-- `cloister.ROSARY_BUNDLE` (service) — /home/runner/work/_temp/ecosystem/cloister/gateway/config.capnp:306
-- `cloister.ROSARY_BUNDLE` (service) — /home/runner/work/_temp/ecosystem/cloister/recipes/rosary-dev/gateway/config.capnp:302
-- `cloister.T_ALICE` (service) — /home/runner/work/_temp/ecosystem/cloister/recipes/multi-tenant-smoke/gateway/config.capnp:292
-- `cloister.T_BOB` (service) — /home/runner/work/_temp/ecosystem/cloister/recipes/multi-tenant-smoke/gateway/config.capnp:294
+- `cloister.CANONICAL_HOURS_MCP` (service) — /home/runner/work/_temp/ecosystem/cloister/gateway/config.capnp:318
+- `cloister.COMPANION` (service) — /home/runner/work/_temp/ecosystem/cloister/gateway/config.capnp:314
+- `cloister.COMPANION` (service) — /home/runner/work/_temp/ecosystem/cloister/recipes/agent-cluster/gateway/config.capnp:306
+- `cloister.LSP_MCP` (service) — /home/runner/work/_temp/ecosystem/cloister/gateway/config.capnp:316
+- `cloister.LSP_MCP` (service) — /home/runner/work/_temp/ecosystem/cloister/recipes/rosary-dev/gateway/config.capnp:310
+- `cloister.MACHE_MCP` (service) — /home/runner/work/_temp/ecosystem/cloister/gateway/config.capnp:308
+- `cloister.MACHE_MCP` (service) — /home/runner/work/_temp/ecosystem/cloister/recipes/agent-cluster/gateway/config.capnp:302
+- `cloister.MACHE_MCP` (service) — /home/runner/work/_temp/ecosystem/cloister/recipes/oss-launch-minimal/gateway/config.capnp:294
+- `cloister.MACHE_MCP` (service) — /home/runner/work/_temp/ecosystem/cloister/recipes/rosary-dev/gateway/config.capnp:304
+- `cloister.NOTME` (service) — /home/runner/work/_temp/ecosystem/cloister/gateway/config.capnp:312
+- `cloister.NOTME` (service) — /home/runner/work/_temp/ecosystem/cloister/recipes/agent-cluster/gateway/config.capnp:304
+- `cloister.NOTME` (service) — /home/runner/work/_temp/ecosystem/cloister/recipes/rosary-dev/gateway/config.capnp:308
+- `cloister.ROSARY_BUNDLE` (service) — /home/runner/work/_temp/ecosystem/cloister/gateway/config.capnp:310
+- `cloister.ROSARY_BUNDLE` (service) — /home/runner/work/_temp/ecosystem/cloister/recipes/rosary-dev/gateway/config.capnp:306
+- `cloister.T_ALICE` (service) — /home/runner/work/_temp/ecosystem/cloister/recipes/multi-tenant-smoke/gateway/config.capnp:296
+- `cloister.T_BOB` (service) — /home/runner/work/_temp/ecosystem/cloister/recipes/multi-tenant-smoke/gateway/config.capnp:298
 - `mache` (service) — /home/runner/work/_temp/ecosystem/cloister/test/fixtures/terraform/wrangler.toml:8
 
 ## Dangling producers
