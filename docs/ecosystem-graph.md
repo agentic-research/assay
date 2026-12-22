@@ -1,7 +1,7 @@
 # assay map
 
 - Resolved edges: 183
-- External dependencies: 4603
+- External dependencies: 4604
 - Dangling producers: 10725
 
 ## Graph
@@ -148,7 +148,7 @@ graph LR
 - `dirs` (cargo_crate) — /home/runner/work/_temp/ecosystem/ley-line-open/rs/ll-open/cli/Cargo.toml:58
 - `dirs-next` (cargo_crate) — /home/runner/work/_temp/ecosystem/rosary/Cargo.toml:47
 - `ed25519-dalek` (cargo_crate) — /home/runner/work/_temp/ecosystem/cloister/rs/crates/cas/Cargo.toml:105
-- `ed25519-dalek` (cargo_crate) — /home/runner/work/_temp/ecosystem/cloister/tools/harness-sandbox/Cargo.toml:59
+- `ed25519-dalek` (cargo_crate) — /home/runner/work/_temp/ecosystem/cloister/tools/harness-sandbox/Cargo.toml:64
 - `ed25519-dalek` (cargo_crate) — /home/runner/work/_temp/ecosystem/ley-line-open/rs/ll-open/cli-lib/Cargo.toml:159
 - `ed25519-dalek` (cargo_crate) — /home/runner/work/_temp/ecosystem/ley-line-open/rs/ll-open/envelope/Cargo.toml:36
 - `ed25519-dalek` (cargo_crate) — /home/runner/work/_temp/ecosystem/ley-line-open/rs/ll-open/sign/Cargo.toml:91
@@ -208,6 +208,7 @@ graph LR
 - `kvm-ioctls` (cargo_crate) — /home/runner/work/_temp/ecosystem/ley-line-open/rs/third_party/libkrun/src/libkrun/Cargo.toml:47
 - `kvm-ioctls` (cargo_crate) — /home/runner/work/_temp/ecosystem/ley-line-open/rs/third_party/libkrun/src/vmm/Cargo.toml:58
 - `libc` (cargo_crate) — /home/runner/work/_temp/ecosystem/cloister/rs/crates/host-runtime/Cargo.toml:18
+- `libc` (cargo_crate) — /home/runner/work/_temp/ecosystem/cloister/tools/harness-sandbox/Cargo.toml:57
 - `libc` (cargo_crate) — /home/runner/work/_temp/ecosystem/ley-line-open/rs/Cargo.toml:42
 - `libc` (cargo_crate) — /home/runner/work/_temp/ecosystem/ley-line-open/rs/ll-core/core/Cargo.toml:26
 - `libc` (cargo_crate) — /home/runner/work/_temp/ecosystem/ley-line-open/rs/ll-core/schema-spec/Cargo.toml:34
@@ -305,7 +306,7 @@ graph LR
 - `r2d2` (cargo_crate) — /home/runner/work/_temp/ecosystem/ley-line-open/rs/ll-open/cli-lib/Cargo.toml:86
 - `r2d2_sqlite` (cargo_crate) — /home/runner/work/_temp/ecosystem/ley-line-open/rs/ll-open/cli-lib/Cargo.toml:87
 - `rand` (cargo_crate) — /home/runner/work/_temp/ecosystem/cloister/rs/crates/cas/Cargo.toml:106
-- `rand` (cargo_crate) — /home/runner/work/_temp/ecosystem/cloister/tools/harness-sandbox/Cargo.toml:60
+- `rand` (cargo_crate) — /home/runner/work/_temp/ecosystem/cloister/tools/harness-sandbox/Cargo.toml:65
 - `rand` (cargo_crate) — /home/runner/work/_temp/ecosystem/ley-line-open/rs/Cargo.toml:72
 - `rand` (cargo_crate) — /home/runner/work/_temp/ecosystem/ley-line-open/rs/ll-open/cli-lib/Cargo.toml:76
 - `rand` (cargo_crate) — /home/runner/work/_temp/ecosystem/ley-line-open/rs/ll-open/sign/Cargo.toml:189
@@ -565,7 +566,7 @@ graph LR
 - `cargo` (cli_binary) — .github/workflows/release.yml:90
 - `cargo` (cli_binary) — .github/workflows/release.yml:127
 - `certificate_validity:` (cli_binary) — .github/workflows/oidc-signing.yml:72
-- `chmod` (cli_binary) — .github/workflows/ci.yml:657
+- `chmod` (cli_binary) — .github/workflows/ci.yml:665
 - `chmod` (cli_binary) — .github/workflows/openssl.yml:35
 - `chmod` (cli_binary) — .github/workflows/release.yml:157
 - `codesign` (cli_binary) — .github/workflows/release-dryrun.yml:305
@@ -575,20 +576,20 @@ graph LR
 - `cosign` (cli_binary) — .github/workflows/release.yml:166
 - `cosign` (cli_binary) — .github/workflows/release.yml:201
 - `curl` (cli_binary) — .github/workflows/ci.yml:59
-- `curl` (cli_binary) — .github/workflows/ci.yml:863
+- `curl` (cli_binary) — .github/workflows/ci.yml:871
 - `curl` (cli_binary) — .github/workflows/release.yml:154
-- `docker` (cli_binary) — .github/workflows/ci.yml:498
+- `docker` (cli_binary) — .github/workflows/ci.yml:506
 - `docker` (cli_binary) — .github/workflows/release-dryrun.yml:231
 - `docker` (cli_binary) — .github/workflows/release.yml:167
 - `enabled:` (cli_binary) — .github/workflows/oidc-signing.yml:73
-- `gh` (cli_binary) — .github/workflows/ci.yml:653
+- `gh` (cli_binary) — .github/workflows/ci.yml:661
 - `gh` (cli_binary) — .github/workflows/coverage.yml:92
 - `gh` (cli_binary) — .github/workflows/release-cli.yml:73
 - `gh` (cli_binary) — .github/workflows/release.yml:211
 - `gh` (cli_binary) — .github/workflows/release.yml:315
 - `gh` (cli_binary) — .github/workflows/sync-integration.yml:157
 - `git` (cli_binary) — .github/workflows/assay-ecosystem.yml:49
-- `git` (cli_binary) — .github/workflows/ci.yml:804
+- `git` (cli_binary) — .github/workflows/ci.yml:812
 - `git` (cli_binary) — .github/workflows/coverage.yml:73
 - `git` (cli_binary) — .github/workflows/mutants.yml:91
 - `git` (cli_binary) — .github/workflows/sync-integration.yml:101
@@ -611,15 +612,15 @@ graph LR
 - `gosec` (cli_binary) — .github/workflows/ci.yml:192
 - `govulncheck` (cli_binary) — .github/workflows/ci.yml:119
 - `grep` (cli_binary) — .github/workflows/ci.yml:50
-- `grep` (cli_binary) — .github/workflows/ci.yml:731
+- `grep` (cli_binary) — .github/workflows/ci.yml:739
 - `grep` (cli_binary) — .github/workflows/lfs-guard.yml:57
 - `grep` (cli_binary) — .github/workflows/publish-dpop.yml:134
 - `grep` (cli_binary) — .github/workflows/release-dryrun.yml:296
 - `issuer_url:` (cli_binary) — .github/workflows/oidc-signing.yml:70
-- `kind` (cli_binary) — .github/workflows/ci.yml:437
-- `kubectl` (cli_binary) — .github/workflows/ci.yml:438
+- `kind` (cli_binary) — .github/workflows/ci.yml:445
+- `kubectl` (cli_binary) — .github/workflows/ci.yml:446
 - `name:` (cli_binary) — .github/workflows/oidc-signing.yml:69
-- `node` (cli_binary) — .github/workflows/ci.yml:705
+- `node` (cli_binary) — .github/workflows/ci.yml:713
 - `node` (cli_binary) — .github/workflows/release-cli.yml:60
 - `npm` (cli_binary) — .github/workflows/publish-dpop.yml:167
 - `openssl` (cli_binary) — .github/workflows/oidc-signing.yml:47
@@ -627,7 +628,7 @@ graph LR
 - `pip` (cli_binary) — .github/workflows/ci.yml:37
 - `pip3` (cli_binary) — .github/workflows/release.yml:126
 - `pip3` (cli_binary) — .github/workflows/release.yml:234
-- `pnpm` (cli_binary) — .github/workflows/ci.yml:701
+- `pnpm` (cli_binary) — .github/workflows/ci.yml:709
 - `pnpm` (cli_binary) — .github/workflows/generated-drift.yml:96
 - `pnpm` (cli_binary) — .github/workflows/publish-dpop.yml:63
 - `pnpm` (cli_binary) — .github/workflows/release-cli.yml:56
@@ -683,7 +684,7 @@ graph LR
 - `test_execution_schema_asset.sh` (cli_binary) — .github/workflows/release-dryrun.yml:157
 - `test_openssl_verify.sh` (cli_binary) — .github/workflows/openssl.yml:42
 - `test_sig1_http_integration.sh` (cli_binary) — .github/workflows/ci.yml:89
-- `unzip` (cli_binary) — .github/workflows/ci.yml:865
+- `unzip` (cli_binary) — .github/workflows/ci.yml:873
 - `uv` (cli_binary) — .github/workflows/interlace-spec-drift.yml:113
 - `wc` (cli_binary) — .github/workflows/mutants.yml:92
 - `{` (cli_binary) — .github/workflows/oidc-signing.yml:52
