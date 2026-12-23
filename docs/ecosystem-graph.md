@@ -2,7 +2,7 @@
 
 - Resolved edges: 183
 - External dependencies: 4604
-- Dangling producers: 10725
+- Dangling producers: 10747
 
 ## Graph
 
@@ -8227,9 +8227,11 @@ graph LR
 - `github.com/agentic-research/cloister/pkg/cluster.BackendKindUnion` (go_package_symbol) — pkg/cluster/cluster.go
 - `github.com/agentic-research/cloister/pkg/cluster.BodyFieldSpec` (go_package_symbol) — pkg/cluster/cluster.go
 - `github.com/agentic-research/cloister/pkg/cluster.Bundle` (go_package_symbol) — pkg/cluster/cluster.go
+- `github.com/agentic-research/cloister/pkg/cluster.BundleImagePin` (go_package_symbol) — pkg/cluster/cluster.go
 - `github.com/agentic-research/cloister/pkg/cluster.BundleKindUnion` (go_package_symbol) — pkg/cluster/cluster.go
 - `github.com/agentic-research/cloister/pkg/cluster.BundleLimits` (go_package_symbol) — pkg/cluster/cluster.go
 - `github.com/agentic-research/cloister/pkg/cluster.Cluster` (go_package_symbol) — pkg/cluster/cluster.go
+- `github.com/agentic-research/cloister/pkg/cluster.ClusterLock` (go_package_symbol) — pkg/cluster/cluster.go
 - `github.com/agentic-research/cloister/pkg/cluster.ClusterMetadata` (go_package_symbol) — pkg/cluster/cluster.go
 - `github.com/agentic-research/cloister/pkg/cluster.Confinement` (go_package_symbol) — pkg/cluster/cluster.go
 - `github.com/agentic-research/cloister/pkg/cluster.ConfinementFs` (go_package_symbol) — pkg/cluster/cluster.go
@@ -8249,23 +8251,35 @@ graph LR
 - `github.com/agentic-research/cloister/pkg/cluster.Gateway` (go_package_symbol) — pkg/cluster/cluster.go
 - `github.com/agentic-research/cloister/pkg/cluster.GatewayMetadata` (go_package_symbol) — pkg/cluster/cluster.go
 - `github.com/agentic-research/cloister/pkg/cluster.GeneratedBackend` (go_package_symbol) — pkg/cluster/cluster.go
+- `github.com/agentic-research/cloister/pkg/cluster.GeneratedBackendKind` (go_package_symbol) — pkg/cluster/cluster.go
+- `github.com/agentic-research/cloister/pkg/cluster.GeneratedBackendKindMcpProxy` (go_package_symbol) — pkg/cluster/cluster.go
+- `github.com/agentic-research/cloister/pkg/cluster.GeneratedBackendKindUdsForward` (go_package_symbol) — pkg/cluster/cluster.go
 - `github.com/agentic-research/cloister/pkg/cluster.HarnessTarget` (go_package_symbol) — pkg/cluster/cluster.go
 - `github.com/agentic-research/cloister/pkg/cluster.HeaderNamedSpec` (go_package_symbol) — pkg/cluster/cluster.go
 - `github.com/agentic-research/cloister/pkg/cluster.HttpForwardBackend` (go_package_symbol) — pkg/cluster/cluster.go
 - `github.com/agentic-research/cloister/pkg/cluster.HttpProxySpec` (go_package_symbol) — pkg/cluster/cluster.go
+- `github.com/agentic-research/cloister/pkg/cluster.ImagePin` (go_package_symbol) — pkg/cluster/cluster.go
 - `github.com/agentic-research/cloister/pkg/cluster.InputSpec` (go_package_symbol) — pkg/cluster/cluster.go
 - `github.com/agentic-research/cloister/pkg/cluster.Inspect` (go_package_symbol) — pkg/cluster/cluster.go
 - `github.com/agentic-research/cloister/pkg/cluster.InspectCrd` (go_package_symbol) — pkg/cluster/cluster.go
 - `github.com/agentic-research/cloister/pkg/cluster.InterlacePolicy` (go_package_symbol) — pkg/cluster/cluster.go
 - `github.com/agentic-research/cloister/pkg/cluster.KubernetesServiceTarget` (go_package_symbol) — pkg/cluster/cluster.go
 - `github.com/agentic-research/cloister/pkg/cluster.LeylineNetBackend` (go_package_symbol) — pkg/cluster/cluster.go
+- `github.com/agentic-research/cloister/pkg/cluster.LockedInput` (go_package_symbol) — pkg/cluster/cluster.go
+- `github.com/agentic-research/cloister/pkg/cluster.LockedInputEntry` (go_package_symbol) — pkg/cluster/cluster.go
 - `github.com/agentic-research/cloister/pkg/cluster.McpRouteSpec` (go_package_symbol) — pkg/cluster/cluster.go
 - `github.com/agentic-research/cloister/pkg/cluster.McpTool` (go_package_symbol) — pkg/cluster/cluster.go
+- `github.com/agentic-research/cloister/pkg/cluster.OperatorImagePin` (go_package_symbol) — pkg/cluster/cluster.go
 - `github.com/agentic-research/cloister/pkg/cluster.PlacementPort` (go_package_symbol) — pkg/cluster/cluster.go
 - `github.com/agentic-research/cloister/pkg/cluster.PlacementSecret` (go_package_symbol) — pkg/cluster/cluster.go
 - `github.com/agentic-research/cloister/pkg/cluster.PlacementSpec` (go_package_symbol) — pkg/cluster/cluster.go
 - `github.com/agentic-research/cloister/pkg/cluster.PortSpec` (go_package_symbol) — pkg/cluster/cluster.go
+- `github.com/agentic-research/cloister/pkg/cluster.ProtocolMode` (go_package_symbol) — pkg/cluster/cluster.go
+- `github.com/agentic-research/cloister/pkg/cluster.ProtocolModeAuto` (go_package_symbol) — pkg/cluster/cluster.go
+- `github.com/agentic-research/cloister/pkg/cluster.ProtocolModeCurrent` (go_package_symbol) — pkg/cluster/cluster.go
+- `github.com/agentic-research/cloister/pkg/cluster.ProtocolModeNext` (go_package_symbol) — pkg/cluster/cluster.go
 - `github.com/agentic-research/cloister/pkg/cluster.QueryParamSpec` (go_package_symbol) — pkg/cluster/cluster.go
+- `github.com/agentic-research/cloister/pkg/cluster.RootfsRow` (go_package_symbol) — pkg/cluster/cluster.go
 - `github.com/agentic-research/cloister/pkg/cluster.Route` (go_package_symbol) — pkg/cluster/cluster.go
 - `github.com/agentic-research/cloister/pkg/cluster.RouteKindUnion` (go_package_symbol) — pkg/cluster/cluster.go
 - `github.com/agentic-research/cloister/pkg/cluster.RouteKindUnion.MarshalJSON` (go_package_symbol) — pkg/cluster/cluster.go
@@ -8274,6 +8288,10 @@ graph LR
 - `github.com/agentic-research/cloister/pkg/cluster.ServiceBindingProxySpec` (go_package_symbol) — pkg/cluster/cluster.go
 - `github.com/agentic-research/cloister/pkg/cluster.SkillDeclaration` (go_package_symbol) — pkg/cluster/cluster.go
 - `github.com/agentic-research/cloister/pkg/cluster.StoragePolicy` (go_package_symbol) — pkg/cluster/cluster.go
+- `github.com/agentic-research/cloister/pkg/cluster.SymlinkMode` (go_package_symbol) — pkg/cluster/cluster.go
+- `github.com/agentic-research/cloister/pkg/cluster.SymlinkModePreserve` (go_package_symbol) — pkg/cluster/cluster.go
+- `github.com/agentic-research/cloister/pkg/cluster.SymlinkModeRefuse` (go_package_symbol) — pkg/cluster/cluster.go
+- `github.com/agentic-research/cloister/pkg/cluster.SymlinkModeResolve` (go_package_symbol) — pkg/cluster/cluster.go
 - `github.com/agentic-research/cloister/pkg/cluster.TenancySpec` (go_package_symbol) — pkg/cluster/cluster.go
 - `github.com/agentic-research/cloister/pkg/cluster.TenantDispatchRow` (go_package_symbol) — pkg/cluster/cluster.go
 - `github.com/agentic-research/cloister/pkg/cluster.TenantDispatchSpec` (go_package_symbol) — pkg/cluster/cluster.go
@@ -8281,6 +8299,10 @@ graph LR
 - `github.com/agentic-research/cloister/pkg/cluster.TierCluster` (go_package_symbol) — pkg/cluster/cluster.go
 - `github.com/agentic-research/cloister/pkg/cluster.TierHypervisor` (go_package_symbol) — pkg/cluster/cluster.go
 - `github.com/agentic-research/cloister/pkg/cluster.UdsForwardBackend` (go_package_symbol) — pkg/cluster/cluster.go
+- `github.com/agentic-research/cloister/pkg/cluster.UnresolvedReason` (go_package_symbol) — pkg/cluster/cluster.go
+- `github.com/agentic-research/cloister/pkg/cluster.UnresolvedReasonAbsent` (go_package_symbol) — pkg/cluster/cluster.go
+- `github.com/agentic-research/cloister/pkg/cluster.UnresolvedReasonUnauthorized` (go_package_symbol) — pkg/cluster/cluster.go
+- `github.com/agentic-research/cloister/pkg/cluster.UnresolvedReasonUnreachable` (go_package_symbol) — pkg/cluster/cluster.go
 - `github.com/agentic-research/cloister/pkg/cluster.VaultProxyService` (go_package_symbol) — pkg/cluster/cluster.go
 - `github.com/agentic-research/cloister/pkg/cluster.VaultProxyServiceInjectionUnion` (go_package_symbol) — pkg/cluster/cluster.go
 - `github.com/agentic-research/cloister/pkg/cluster.VaultProxyServiceInjectionUnion.MarshalJSON` (go_package_symbol) — pkg/cluster/cluster.go
