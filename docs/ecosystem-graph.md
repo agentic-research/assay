@@ -1,7 +1,7 @@
 # assay map
 
 - Resolved edges: 183
-- External dependencies: 4604
+- External dependencies: 4600
 - Dangling producers: 10747
 
 ## Graph
@@ -60,7 +60,6 @@ graph LR
 - `axum` (cargo_crate) — /home/runner/work/_temp/ecosystem/ley-line-open/rs/ll-open/cli-lib/Cargo.toml:103
 - `axum` (cargo_crate) — /home/runner/work/_temp/ecosystem/ley-line-open/rs/ll-open/sign/Cargo.toml:127
 - `axum` (cargo_crate) — /home/runner/work/_temp/ecosystem/rosary/Cargo.toml:110
-- `base64` (cargo_crate) — /home/runner/work/_temp/ecosystem/cloister/rs/crates/cas/Cargo.toml:108
 - `base64` (cargo_crate) — /home/runner/work/_temp/ecosystem/cloister/tools/harness-sandbox/Cargo.toml:52
 - `base64` (cargo_crate) — /home/runner/work/_temp/ecosystem/ley-line-open/rs/ll-open/cli-lib/Cargo.toml:104
 - `base64` (cargo_crate) — /home/runner/work/_temp/ecosystem/ley-line-open/rs/ll-open/cli/Cargo.toml:74
@@ -147,7 +146,6 @@ graph LR
 - `dirs` (cargo_crate) — /home/runner/work/_temp/ecosystem/ley-line-open/rs/ll-open/cli-lib/Cargo.toml:105
 - `dirs` (cargo_crate) — /home/runner/work/_temp/ecosystem/ley-line-open/rs/ll-open/cli/Cargo.toml:58
 - `dirs-next` (cargo_crate) — /home/runner/work/_temp/ecosystem/rosary/Cargo.toml:47
-- `ed25519-dalek` (cargo_crate) — /home/runner/work/_temp/ecosystem/cloister/rs/crates/cas/Cargo.toml:105
 - `ed25519-dalek` (cargo_crate) — /home/runner/work/_temp/ecosystem/cloister/tools/harness-sandbox/Cargo.toml:64
 - `ed25519-dalek` (cargo_crate) — /home/runner/work/_temp/ecosystem/ley-line-open/rs/ll-open/cli-lib/Cargo.toml:159
 - `ed25519-dalek` (cargo_crate) — /home/runner/work/_temp/ecosystem/ley-line-open/rs/ll-open/envelope/Cargo.toml:36
@@ -305,7 +303,6 @@ graph LR
 - `proptest` (cargo_crate) — /home/runner/work/_temp/ecosystem/rosary/Cargo.toml:149
 - `r2d2` (cargo_crate) — /home/runner/work/_temp/ecosystem/ley-line-open/rs/ll-open/cli-lib/Cargo.toml:86
 - `r2d2_sqlite` (cargo_crate) — /home/runner/work/_temp/ecosystem/ley-line-open/rs/ll-open/cli-lib/Cargo.toml:87
-- `rand` (cargo_crate) — /home/runner/work/_temp/ecosystem/cloister/rs/crates/cas/Cargo.toml:106
 - `rand` (cargo_crate) — /home/runner/work/_temp/ecosystem/cloister/tools/harness-sandbox/Cargo.toml:65
 - `rand` (cargo_crate) — /home/runner/work/_temp/ecosystem/ley-line-open/rs/Cargo.toml:72
 - `rand` (cargo_crate) — /home/runner/work/_temp/ecosystem/ley-line-open/rs/ll-open/cli-lib/Cargo.toml:76
@@ -378,7 +375,6 @@ graph LR
 - `serde_json` (cargo_crate) — /home/runner/work/_temp/ecosystem/rosary/crates/crypto/Cargo.toml:20
 - `serial_test` (cargo_crate) — /home/runner/work/_temp/ecosystem/ley-line-open/rs/ll-open/cli-lib/Cargo.toml:179
 - `serial_test` (cargo_crate) — /home/runner/work/_temp/ecosystem/ley-line-open/rs/ll-open/sign/Cargo.toml:203
-- `sha2` (cargo_crate) — /home/runner/work/_temp/ecosystem/cloister/rs/crates/cas/Cargo.toml:107
 - `sha2` (cargo_crate) — /home/runner/work/_temp/ecosystem/cloister/rs/crates/host-runtime/Cargo.toml:22
 - `sha2` (cargo_crate) — /home/runner/work/_temp/ecosystem/ley-line-open/rs/Cargo.toml:87
 - `sha2` (cargo_crate) — /home/runner/work/_temp/ecosystem/ley-line-open/rs/ll-core/mcp-protocol-schema/Cargo.toml:19
@@ -4616,7 +4612,6 @@ graph LR
 - `billing` (service) — /home/runner/work/_temp/ecosystem/cloister/test/fixtures/terraform/wrangler.toml:14
 - `cloister.CANONICAL_HOURS_MCP` (service) — /home/runner/work/_temp/ecosystem/cloister/gateway/config.capnp:330
 - `cloister.COMPANION` (service) — /home/runner/work/_temp/ecosystem/cloister/gateway/config.capnp:326
-- `cloister.COMPANION` (service) — /home/runner/work/_temp/ecosystem/cloister/recipes/agent-cluster/gateway/config.capnp:318
 - `cloister.LSP_MCP` (service) — /home/runner/work/_temp/ecosystem/cloister/gateway/config.capnp:328
 - `cloister.LSP_MCP` (service) — /home/runner/work/_temp/ecosystem/cloister/recipes/rosary-dev/gateway/config.capnp:322
 - `cloister.MACHE_MCP` (service) — /home/runner/work/_temp/ecosystem/cloister/gateway/config.capnp:320
@@ -4627,6 +4622,7 @@ graph LR
 - `cloister.NOTME` (service) — /home/runner/work/_temp/ecosystem/cloister/recipes/agent-cluster/gateway/config.capnp:316
 - `cloister.NOTME` (service) — /home/runner/work/_temp/ecosystem/cloister/recipes/rosary-dev/gateway/config.capnp:320
 - `cloister.ROSARY_BUNDLE` (service) — /home/runner/work/_temp/ecosystem/cloister/gateway/config.capnp:322
+- `cloister.ROSARY_BUNDLE` (service) — /home/runner/work/_temp/ecosystem/cloister/recipes/agent-cluster/gateway/config.capnp:318
 - `cloister.ROSARY_BUNDLE` (service) — /home/runner/work/_temp/ecosystem/cloister/recipes/rosary-dev/gateway/config.capnp:318
 - `cloister.T_ALICE` (service) — /home/runner/work/_temp/ecosystem/cloister/recipes/multi-tenant-smoke/gateway/config.capnp:308
 - `cloister.T_BOB` (service) — /home/runner/work/_temp/ecosystem/cloister/recipes/multi-tenant-smoke/gateway/config.capnp:310
